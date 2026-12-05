@@ -74,7 +74,6 @@ A responsum is a written ruling sent in reply to a concrete question. The genre 
   - North Africa: mostly scattered specimens.
   - Provence: almost nothing by its leading scholars was published "until recently." Limited collections of Rabad and of R. Avraham b. Yitzchak of Narbonne have now appeared.
   - Ashkenaz/France: Gershom (ed. Eidelberg 1955), Rashi (ed. Elfenbein 1943), *Teshuvot Ḥakhmei Ẓarefat ve-Loter* (1881), and collections of Rabbeinu Tam, Eliezer b. Nathan and Maharam assembled by pupils and later scholars.
-  - EJ's article does not discuss Italy.
   — [EJ "Responsa"](https://www.jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0017_0_16661.html)
 - **Posthumous compilation.** In the Geonic and Rishonic periods responsa were edited and collected after the author's death. R. Binyamin ben Mattityahu (Binyamin Ze'ev, 15th–16th c.) is usually considered the first to edit and print his own. — [HW שאלות ותשובות](https://he.wikipedia.org/wiki/שאלות_ותשובות)
 
@@ -315,7 +314,7 @@ Source for all rows unless noted: [HW תשובות הגאונים](https://he.wi
 | תשובות הגאונים ליק (מוסאפיה) | Teshuvot ha-Geonim, Lyck (Mussafia) | Lyck 1864; compiled by R. Jacob Mussafia of Split, notes by S. Buber | |
 | תשובות הגאונים קורונל | Teshuvot ha-Geonim (Coronel) | Vienna 1871 | Sefaria: from a manuscript found in Hebron, 117 responsa ([Sefaria](https://www.sefaria.org/api/v2/index/Teshuvot%20HaGeonim)). |
 | תורתן של ראשונים | Toratan shel Rishonim | Frankfurt 1882 (ed. Ch. M. Horowitz), 2 parts | |
-| תשובות גאוני מזרח ומערב | Teshuvot Ge'onei Mizrach u-Ma'arav | Berlin 1888 (J. Müller); JE says 1885 | Babylonian Geonim plus scholars of Spain and Kairouan. EJ: includes Ḥanokh and Moses b. Ḥanokh. |
+| תשובות גאוני מזרח ומערב | Teshuvot Ge'onei Mizrach u-Ma'arav | Berlin 1888 (J. Müller); JE says 1885 | Babylonian Geonim plus scholars of Spain and Kairouan. EJ: includes Ḥanokh and Moses b. Ḥanokh ([EJ "Responsa"](https://www.jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0017_0_16661.html)). |
 | זכרון לראשונים ולאחרונים / "תשובות הגאונים הרכבי" | Teshuvot ha-Geonim (Harkavy) | Mekize Nirdamim, Berlin 1887 (JE says 1885) | From St. Petersburg (Genizah-type) manuscripts. Keeps the original *kuntras* format; some grouped by Shmuel b. Chofni, Sherira and Hai; also includes Shmuel ha-Nagid and the Rif. Sefaria has 559 simanim. |
 | קהלת שלמה | Kehillat Shlomo | Jerusalem 1899 (S. A. Wertheimer) | Reissued in *Ginzei Yerushalayim* (1992–2000). |
 | גאוניקה | Geonica (L. Ginzberg) | New York 1909, 2 vols, English | |
@@ -330,7 +329,7 @@ Source for all rows unless noted: [HW תשובות הגאונים](https://he.wi
 | תשובות רב האי גאון | Z. Groner | *Alei Sefer* 13 (Bar-Ilan, 1985) | |
 | תשובות הגאונים "גרש ירחים" | Harpenes, ed. | 1995, 1996, 2002, 2004 | Topical. EJ cites a 1992 Harpenes topical edition ([EJ "Geonic Literature"](https://jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0007_0_07185.html)). |
 | אוצר הגאונים | Otzar ha-Geonim (Lewin) | 1928–1944 plus continuations | See Q2. |
-| אגרת רב שרירא גאון | Iggeret Rav Sherira Gaon | Ed. B. M. Lewin (1921) in both recensions ([EJ "Geonic Literature"](https://jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0007_0_07185.html)) | "Spanish" recension (first printed in Sefer Yuchasin, 1566) and "French" recension. J. N. Epstein held the French usually correct, now the scholarly consensus; it bears on whether Rabbi wrote the Mishnah down ([HW אגרת רב שרירא גאון](https://he.wikipedia.org/wiki/אגרת_רב_שרירא_גאון)). |
+| אגרת רב שרירא גאון | Iggeret Rav Sherira Gaon | Ed. B. M. Lewin (1921) in both recensions ([EJ "Geonic Literature"](https://jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0007_0_07185.html)) | "Spanish" recension (first printed in Sefer Yuchasin, 1566) and "French" recension. The Spanish recension used to be considered more accurate, and traditional circles still hold so. J. N. Epstein argued that the French is usually correct, and that is now the accepted view among scholars. Some sources call the letter "כיצד נכתבה המשנה" after its opening question ([HW אגרת רב שרירא גאון](https://he.wikipedia.org/wiki/אגרת_רב_שרירא_גאון)). |
 - **Where the medieval printings came from.** Besides manuscripts, Rishonim who quoted Geonic responsa were a key source, especially R. Yehudah al-Bargeloni's *Sefer ha-Ittim*. — [HW תשובות הגאונים](https://he.wikipedia.org/wiki/תשובות_הגאונים)
 
 #### C. Rishonim: Ashkenaz and northern France
@@ -355,7 +354,7 @@ Source for all rows unless noted: [HW תשובות הגאונים](https://he.wi
   - Some Maharam responsa are printed inside Rashba part 1 (Bologna 1539). — [HW שו"ת הרשב"א](https://he.wikipedia.org/wiki/שו%22ת_הרשב%22א)
   - Bar-Ilan carries the Prague, Cremona, Lvov and Berlin editions, "Sinai and Likkutim," and "Maharam of Rothenburg and his Colleagues." — [Bar-Ilan list v34](https://www.responsa.org.il/wp-content/uploads/2026/05/34-%D7%94%D7%A8%D7%A9%D7%99%D7%9E%D7%94-%D7%94%D7%9E%D7%9C%D7%90%D7%94.pdf)
 - **Maharil (מהרי"ל, R. Yaakov Moelin, c. 1363 Mainz – 1427 Worms).**
-  - He sent responsa throughout central Europe; many deal with orphans, widows, inheritance, *agunot* and mourning after the 1421 Vienna massacre.
+  - He sent responsa throughout central Europe. He lived through the expulsion from Austria, the Vienna massacre of 1421 and the Bohemian wars. HW says these hardships show in his responsa, many of which deal with orphans, widows, inheritance, *agunot* and mourning.
   - A student printed part of his responsa in Cremona in 1556. R. Yitzchak Satz collected further responsa from manuscripts as *Shut Maharil ha-Chadashot* (Jerusalem, 1977) and edited *Shut Maharil* (Jerusalem, 1980). Krakow 1881 is a common older edition.
   - His *Minhagei Maharil* (compiled by a student) is cited constantly by the Rema.
   — [HW מהרי"ל](https://he.wikipedia.org/wiki/מהרי%22ל)
@@ -386,7 +385,7 @@ Source for all rows unless noted: [HW תשובות הגאונים](https://he.wi
 #### E. Spain
 - **Rif (רי"ף, R. Yitzchak Alfasi, 1013–1103).** Hundreds of his responsa survive, in Hebrew and Arabic ([HW רי"ף](https://he.wikipedia.org/wiki/רי%22ף)). Printed in Livorno, 1780 ([JE](https://www.jewishencyclopedia.com/articles/13525-sheelot-u-teshubot)), in Hebrew translation ([English Wikipedia, History of responsa](https://en.wikipedia.org/wiki/History_of_responsa_in_Judaism)). A New York 1975 edition is on HebrewBooks ([HW רי"ף](https://he.wikipedia.org/wiki/רי%22ף)).
 - **Ri Migash (ר"י מיגאש, R. Yosef ibn Migash, 1077–1141), Lucena.**
-  - Rif's successor. Most of his responsa are translated from Arabic.
+  - The Rif's foremost student and head of the Lucena yeshiva; Rambam regarded him as his teacher. Most of his responsa are translated from Arabic.
   - Modern edition: R. Nehorai Ochana, *She'elot u-Teshuvot R"Y Migash* (Machon Yerushalayim, 2017). Genizah responsa were published by A. Ashur.
   — [HW ר"י מיגאש](https://he.wikipedia.org/wiki/ר%22י_מיגאש)
   - First edition Salonika 1791. — [JE](https://www.jewishencyclopedia.com/articles/13525-sheelot-u-teshubot)
@@ -536,7 +535,7 @@ Unless another link is given, each row comes from that work's entry in [Sefaria'
 | Mahari Bruna | Jerusalem 1960 (unknown) | Anthology (CC-BY) | 111 |
 | Teshuvot Maharik | Warsaw 1884 (PD) | — | 197 |
 | Teshuvot Min HaShamayim | Königsberg 1858 (PD) | Josh Weiner, 2022 (licence unknown); Community (CC0) | 70 |
-| Chazeh Hatenufa (classed under Acharonim) | Lemberg 1886 (PD) | — | — |
+| Chazeh Hatenufa (classed under Acharonim, though dated c. 1310–1370) | PD version whose title reads "Chaim Shaal, Lemberg, 1886" (the label looks wrong) | — | 64 simanim |
 | Pitchei Teshuva (YD, EH, CM) / Sha'arei Teshuvah (OC) | Lemberg 1888 / 1893 (PD) | Community | — |
 
 **Not in Sefaria's Responsa catalogue:** Rabbeinu Gershom, Rif, Sefer ha-Yashar (responsa), Ra'avad, Ramban (genuine), Avraham b. ha-Rambam, Mahari Mintz, Sha'arei Tzedek, Halakhot Pesukot min ha-Geonim, Geonei Mizrach u-Ma'arav, Geonim Kadmonim and Otzar ha-Geonim. — [Sefaria index API](https://www.sefaria.org/api/index)

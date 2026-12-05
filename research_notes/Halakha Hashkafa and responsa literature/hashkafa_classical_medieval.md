@@ -142,7 +142,8 @@ Each work has its own internal division, and citations follow it: ma'amar:sectio
 | Other pre-1750 Kabbalah on Sefaria | Recanati on the Torah; Ma'arekhet HaElokut; Avodat HaKodesh (Ibn Gabbai); Maggid Meisharim (Karo); Chesed LeAvraham (Azulai, Gaza 1618–22); Shomer Emunim (Ergas, a defense of Kabbalah); Mitpachat Sefarim (Emden, 1733–1767) | — | On Sefaria | [Sefaria TOC API](https://www.sefaria.org/api/index), [Mitpachat Sefarim idx](https://www.sefaria.org/api/v2/raw/index/Mitpachat_Sefarim) |
 
 **Zohar authorship critics and defenders:**
-- Critics: Yaakov Emden (*Mitpachat Sefarim*), Elazar Fleckeles, and the Yemenite R. Yihye Qafih (1849–1931). Elijah Delmedigo and Leone Modena (*Ari Nohem*) appear among the critical texts. Defenders of antiquity include R. Menachem Mendel Kasher and R. Reuven Margaliot — [he.wiki, Zohar](https://he.wikipedia.org/wiki/ספר_הזוהר).
+- Critics: Yaakov Emden (*Mitpachat Sefarim*), Elazar Fleckeles, and the Yemenite Dor De'ah movement of R. Yihye Qafih (1849–1931), which firmly rejected Kabbalah. Defenders of antiquity include R. Menachem Mendel Kasher and R. Reuven Margaliot — [he.wiki, Zohar](https://he.wikipedia.org/wiki/ספר_הזוהר).
+- Elijah del Medigo's arguments "were echoed by Leon of Modena (d. 1648) in his *Ari Nohem*, by Jean Morin (d. 1659), and by Jacob Emden (d. 1776)". Emden wrote *Mitpachat Sefarim* "in an effort against the remaining adherents of the Sabbatean movement" — [Wikipedia, Zohar](https://en.wikipedia.org/wiki/Zohar).
 - Qafih's anti-Zohar book "The Wars of God" (מלחמות השם) is on Sefaria (he.wikisource text, CC-BY-SA) — [Wars of God versions](https://www.sefaria.org/api/texts/versions/The_Wars_of_God).
 
 **The Sabbatean crisis and its effect on Kabbalah:**
