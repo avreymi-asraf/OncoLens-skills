@@ -279,14 +279,15 @@ The main doctrinal fault lines are:
 
 ### Gaps
 - I found no source that documents Maharal's curricular role in Chassidic or Religious Zionist yeshivot. The English Wikipedia article does not discuss his influence on Hasidism, Rav Kook or R. Hutner.
-- I did not verify R. Ovadia Yosef's stated position that halakha does not follow the Zohar (Halichot Olam introduction). The only source surfaced was a forum post via search.
+- I did not verify R. Ovadia Yosef's position on the Zohar's *halakhic* weight (Halichot Olam introduction); the only source surfaced was a forum post via search. Wikipedia's summary of his view on the Zohar's *authorship* is cited above, but that is a different question.
+- A claim that Salanter had Mesillat Yesharim, Tikkun Middot HaNefesh and Cheshbon HaNefesh reprinted in Vilna appeared only in a search-result excerpt. The current Wikipedia "Musar literature" article does not contain it, so it is left out of the findings.
 - The Religious Zionist curricular claims rest on search summaries of yeshiva.org.il pages; I did not fetch the pages themselves.
 - I did not research the content of the Raavad's gloss on Hilkhot Teshuvah 5:5 (foreknowledge); a Sefaria lookup under "Raavad on Mishneh Torah, Repentance" returned 404.
 
 ## What English and Hebrew translations exist, and which are freely licensed or on Sefaria?
 
 ### Takeaway
-Translations of the Judeo-Arabic classics run in three generations. Medieval Ibn Tibbon versions are public domain and are on Sefaria or Wikisource. Kafih's and Schwarz's 20th–21st-century translations from the Arabic are copyrighted and absent from Sefaria. Modern English translations (Pines, Kogan, Pritzker Zohar, Feldman, Weiss) are generally not openly licensed.
+Translations of the Judeo-Arabic classics run in three generations. Medieval Ibn Tibbon versions are public domain and are on Sefaria or Wikisource. Kafih's and Schwarz's 20th–21st-century translations from the Arabic are copyrighted and absent from Sefaria. Modern English translations (Pines, Mansoor, the Pritzker Zohar, Feldman, Weiss) are commercial editions; none of them appears among the Sefaria versions I checked.
 Sefaria nonetheless carries a substantial openly licensed layer: public-domain English (Friedländer's Guide, Hirschfeld's Kuzari, Hyamson's Chovot, Gorfinkle, Glick, the 1933 Soncino Zohar); CC-BY translations (Chavel's Ramban, Husik's Ikkarim, Sebag, Munk, Cohen, Townsend/Berman, the Sefaria Midrash Rabbah); and CC0 Sefaria translations (Nataf's Sha'arei Teshuvah, Sefer HaChinukh and Tomer Devorah). Many Hebrew base texts are licensed CC-BY-NC (Torat Emet) or are of unknown status.
 
 ### Cited Findings
@@ -295,12 +296,13 @@ Sefaria nonetheless carries a substantial openly licensed layer: public-domain E
 
 | Work | Medieval Hebrew | Modern Hebrew | English | Sources |
 |---|---|---|---|---|
-| Moreh Nevukhim | Samuel ibn Tibbon (1204); Yehuda al-Harizi (considered inferior but more readable) | Aharon Mani (1957); Yosef Kafih (Mossad HaRav Kook; 1972 per he.wiki, 1977 per en.wiki — conflict); Michael Schwarz (Tel Aviv Univ. 2002; won the Israel Prize); Hillel Gershuni (Mif'al Mishneh Torah, ed. Yochai Makbili, 2018–2021, 3 vols); Lefin (partial, c. 1831) | Friedländer (1881, 3 vols; one-volume revision 1904); Chaim Rabin (1952, abridged); Shlomo Pines (1963, 2 vols, essay by Leo Strauss); Lenn E. Goodman and Phillip I. Lieberman (2024) | [en.wiki](https://en.wikipedia.org/wiki/The_Guide_for_the_Perplexed), [he.wiki](https://he.wikipedia.org/wiki/מורה_הנבוכים) |
-| Kuzari | Yehuda ibn Tibbon (1170 per he.wiki; first printed Fano 1506); Yehuda ibn Cardinal (fragments) | Yehuda Even Shmuel (Dvir 1972; interpretive and reorders some chapters); Yosef Kafih (1997); Yitzchak Shilat (2010); Michael Schwarz (Ben-Gurion Univ. and Bialik Institute, 2017; vocalized popular edition 2022) | Hirschfeld (1905); N. Daniel Korobkin (Feldheim, 2009 edition) | [en.wiki](https://en.wikipedia.org/wiki/Kuzari), [he.wiki](https://he.wikipedia.org/wiki/ספר_הכוזרי) |
-| Emunot ve-De'ot | Yehuda ibn Tibbon (1186; first printed Constantinople 1562); anonymous paraphrase ("Pitron"; partly edited by Gollancz 1902), the main route by which Saadia reached non-Arabic readers | Yosef Kafih (Judeo-Arabic edition and Hebrew translation, 1970) | Samuel Rosenblatt (Yale Judaica, 1948, unabridged) | [en.wiki](https://en.wikipedia.org/wiki/The_Book_of_Beliefs_and_Opinions), [SEP](https://plato.stanford.edu/entries/saadya/) |
-| Chovot HaLevavot | Yehuda ibn Tibbon (1161–1180); Yosef Kimhi (incomplete) | Yosef Kafih (1973, facing the Judeo-Arabic) | Moses Hyamson (1925); Yosef Sebag (online) | [en.wiki](https://en.wikipedia.org/wiki/Chovot_HaLevavot), [Sefaria ver](https://www.sefaria.org/api/texts/versions/Duties_of_the_Heart) |
+| Moreh Nevukhim | Samuel ibn Tibbon: first edition 1204 and a revised version with glossary (*Perush ha-Millot ha-Zarot*) 1213, per SEP; en.wiki also gives 1204, while he.wiki says 1224, "about twenty years after Rambam's death" (conflict). New Feldheim edition of Ibn Tibbon, 2019. Yehuda al-Harizi (1225 per he.wiki; "inferior, though more user-friendly") | Satanov (parts II–III, 1795); Lefin (part I, printed probably 1831); Aharon Mani (5717, i.e. 1956/57); Yosef Kafih (Mossad HaRav Kook; 1972 per he.wiki, 1977 per en.wiki — conflict; based mainly on Yemenite manuscripts); Michael Schwarz (Tel Aviv Univ. 2002; won the Israel Prize); Hillel Gershuni (Mishneh Torah Project, Kedumim, ed. Yochai Makbili, 2018–2021) | Friedländer (1881, 3 vols; one-volume revision 1904, still sold by Dover); Chaim Rabin (1952, abridged); Shlomo Pines (University of Chicago Press 1963, 2 vols, essay by Leo Strauss; "the most popular"); Lenn E. Goodman and Phillip I. Lieberman (2024). Latin 1520 and Buxtorf 1629; Munk's French with the first critical edition, from 1856 | [en.wiki](https://en.wikipedia.org/wiki/The_Guide_for_the_Perplexed), [he.wiki](https://he.wikipedia.org/wiki/מורה_הנבוכים), [SEP, Ibn Tibbon](https://plato.stanford.edu/entries/tibbon/) |
+| Commentary on Avot, incl. Shemonah Perakim | Samuel ibn Tibbon, completed "according to the manuscript" in 1202; the Eight Chapters became "the standard introduction to philosophical ethics in Hebrew" | — | Gorfinkle (PD on Sefaria) | [SEP, Ibn Tibbon](https://plato.stanford.edu/entries/tibbon/), [Sefaria ver](https://www.sefaria.org/api/texts/versions/Eight_Chapters) |
+| Kuzari | Yehuda ibn Tibbon (1170 per he.wiki; first printed Fano 1506); Yehuda ibn Cardinal (fragments) | Yehuda Even Shmuel (5733, given as 1972 by both Wikipedias; Sefaria labels its copy 1973; an "interpretive translation" that reorders some chapters); Avraham Tzafroni (based on Ibn Tibbon); Yosef Kafih (5757, i.e. 1996/97, facing the Arabic; 4th ed. 2013); Yitzchak Shilat (5770, i.e. 2009/10, from the Bodleian manuscript); Michael Schwarz (Ben-Gurion Univ. and Bialik Institute, 2017; vocalized popular edition, Yedioth Books, 2022). Arabic critical edition: Baneth 1977 | Hirschfeld (1905); N. Daniel Korobkin (Feldheim, 2009) | [en.wiki](https://en.wikipedia.org/wiki/Kuzari), [he.wiki](https://he.wikipedia.org/wiki/ספר_הכוזרי) |
+| Emunot ve-De'ot | Yehuda ibn Tibbon (1186; first printed Constantinople 1562); anonymous paraphrase ("Pitron"; partly edited by Gollancz 1902), the main route by which Saadia reached non-Arabic readers | Yosef Kafih (Judeo-Arabic edition and Hebrew translation, 1970; Wikipedia links a full text of Kafih's translation on daat.ac.il). Earlier Arabic edition: Landauer, Leiden 1880 | Samuel Rosenblatt (Yale Judaica, 1948, unabridged) | [en.wiki](https://en.wikipedia.org/wiki/The_Book_of_Beliefs_and_Opinions), [SEP](https://plato.stanford.edu/entries/saadya/) |
+| Chovot HaLevavot | Yehuda ibn Tibbon (1161–1180); Yosef Kimhi (did not survive complete) | Yosef Kafih (1973, facing the Judeo-Arabic) | Moses Hyamson (5 vols 1925–1947; Feldheim 2-vol. ed. 1970; from Ibn Tibbon); Menahem Mansoor (Littman / Routledge 1973; from the Arabic); Daniel Haberman (Feldheim 1996; from Ibn Tibbon, consulting Kafih and Mansoor); Yosef Sebag (online, CC-BY on Sefaria) | [en.wiki](https://en.wikipedia.org/wiki/Chovot_HaLevavot), [Sefaria ver](https://www.sefaria.org/api/texts/versions/Duties_of_the_Heart) |
 | Ibn Gabirol, Tikkun Middot HaNefesh | Yehuda ibn Tibbon | — | Stephen S. Wise (1902) | [SEP](https://plato.stanford.edu/entries/ibn-gabirol/), [Sefaria ver](https://www.sefaria.org/api/texts/versions/The_Improvement_of_the_Moral_Qualities) |
-| Iggeret Teiman | Samuel ibn Tibbon; Nahum Ma'aravi; Avraham ben Hasdai | — | English text on en.wikisource (on Sefaria, CC-BY-SA) | [Wikipedia](https://en.wikipedia.org/wiki/Epistle_to_Yemen), [Sefaria ver](https://www.sefaria.org/api/texts/versions/Iggerot_HaRambam) |
+| Iggeret Teiman | Samuel ibn Tibbon; Nahum Ma'aravi; Avraham ben Hasdai | Critical edition of the Arabic and the three Hebrew versions: Halkin (American Academy for Jewish Research, 1952) | Boaz Cohen (in Halkin's 1952 edition); Halkin and Hartman, *Crisis and Leadership: Epistles of Maimonides* (JPS 1985); an English text on en.wikisource (on Sefaria, CC-BY-SA) | [Wikipedia](https://en.wikipedia.org/wiki/Epistle_to_Yemen), [Sefaria ver](https://www.sefaria.org/api/texts/versions/Iggerot_HaRambam) |
 | Ibn Daud, Exalted Faith | Shlomo ben Labi (*Emunah Ramah*); Samuel Motot | — | — | [Wikipedia](https://en.wikipedia.org/wiki/Abraham_ibn_Daud) |
 
 - **English translations of Hebrew-language classics:**
@@ -315,6 +317,7 @@ Sefaria nonetheless carries a substantial openly licensed layer: public-domain E
   - Rosenberg (partial, 5 vols, New York 1927).
   - Daniel Frisch, *Matok MiDvash* (popular, with commentary).
   - Source: [he.wiki, Zohar](https://he.wikipedia.org/wiki/ספר_הזוהר).
+- **Copyright shapes which Hebrew Guide gets reused.** Hebrew Wikipedia says the Mishneh Torah Project commissioned Gershuni's new translation because "they could not obtain the consent of the copyright holders of the new translations" to print one alongside their commentary. That Gershuni / Makbili text is the one Sefaria now serves by default (license "unknown") — [he.wiki, Moreh](https://he.wikipedia.org/wiki/מורה_הנבוכים), [Sefaria ver](https://www.sefaria.org/api/texts/versions/Guide_for_the_Perplexed).
 
 #### Sefaria license matrix for key works (versions API, 5 Dec 2026)
 
@@ -325,21 +328,22 @@ Sefaria nonetheless carries a substantial openly licensed layer: public-domain E
 | Ibn Ezra | Strickman and Silver (CC-BY-NC) | Piotrkow 1907–11 (PD); Wikisource Mikraot Gedolot (CC-BY-SA) | [ver](https://www.sefaria.org/api/texts/versions/Ibn_Ezra_on_Genesis) |
 | Ramban on Torah | Chavel 1971–76 (CC-BY) | Sefaria Vocalized (CC0) | [ver](https://www.sefaria.org/api/texts/versions/Ramban_on_Genesis) |
 | Rabbeinu Bachya | Munk 1998 (CC-BY) | Sefaria Vocalized (CC0); Warsaw 1878 (PD) | [ver](https://www.sefaria.org/api/texts/versions/Rabbeinu_Bahya) |
-| Abarbanel on Torah | Partial (D. Cohen thesis; unknown) | Warsaw 1862 (PD) | [ver](https://www.sefaria.org/api/texts/versions/Abarbanel_on_Torah) |
+| Abarbanel on Torah | Sefaria Community Translation (CC0); excerpts from D. E. Cohen's 2015 PhD thesis (unknown) | Warsaw 1862 (PD); Venice 1579 (unknown) | [ver](https://www.sefaria.org/api/texts/versions/Abarbanel_on_Torah) |
+| Alshekh on Torah (Torat Moshe) | Sefaria Community Translation (CC0) | Warsaw 1875 (PD) | [ver](https://www.sefaria.org/api/texts/versions/Alshekh_on_Torah) |
 | Sforno / Akeidat Yitzchak / Or HaChaim | Munk translations (CC-BY) | Sefaria Vocalized (CC0); Akeidah Pressburg 1849 (PD) | [ver](https://www.sefaria.org/api/texts/versions/Akeidat_Yitzchak), [ver](https://www.sefaria.org/api/texts/versions/Or_HaChaim_on_Genesis) |
 | Kli Yakar | "Sefaria Kli Yakar, 2026 (Claude 3.7, ed. Francis Nataf) ✧" (CC-BY), i.e. an AI-assisted translation | Sefaria Vocalized (CC0) | [ver](https://www.sefaria.org/api/texts/versions/Kli_Yakar_on_Genesis) |
 | Ein Yaakov | Glick 1916–21 (PD) | Daat edition (PD) | [ver](https://www.sefaria.org/api/texts/versions/Ein_Yaakov) |
 | Pirkei Avot | Kulp (CC-BY); Open Mishnah (CC-BY-SA); Gorfinkle 1913 (PD) | Vilna 1913 (PD); Torat Emet (CC-BY-NC); Kehati (Copyright) | [ver](https://www.sefaria.org/api/texts/versions/Pirkei_Avot) |
 | Avot de-Rabbi Natan | Soncino (Cohen) 1965 (CC-BY); Kasher 2019 (CC-BY) | Vilna 1883 (PD); Schechter A 1887 (PD) | [ver](https://www.sefaria.org/api/texts/versions/Avot_DeRabbi_Natan) |
 | Midrash Rabbah | "The Sefaria Midrash Rabbah, 2022" (CC-BY) | Torat Emet (CC-BY-NC); Bereshit R. also from Wikisource (CC-BY-SA) and Daat (PD) | [ver](https://www.sefaria.org/api/texts/versions/Bereshit_Rabbah) |
-| Tanchuma | Berman (CC-BY); Townsend for Buber (CC-BY) | Torat Emet (PD); Buber 1885 (PD) | [ver](https://www.sefaria.org/api/texts/versions/Midrash_Tanchuma) |
-| PdRK / Pesikta Rabbati / Tanna de-Vei Eliyahu / Midrash Tehillim / Yalkut | Only Sefaria Community Translation (CC0, often partial) | PdRK: Mandelbaum (CC-BY); others: tora.ws / Daat (PD); Yalkut on Torah: Torat Emet (CC-BY-NC) | [ver](https://www.sefaria.org/api/texts/versions/Pesikta_DeRav_Kahana), [ver](https://www.sefaria.org/api/texts/versions/Yalkut_Shimoni_on_Torah) |
+| Tanchuma | Standard text: Berman (CC-BY), and Townsend's Buber-recension translation "edited and supplemented by R. Francis Nataf" (CC-BY). "Midrash Tanchuma Buber": Townsend 1989 (CC-BY) | Torat Emet (PD); Buber 1885 (PD) | [ver](https://www.sefaria.org/api/texts/versions/Midrash_Tanchuma), [ver](https://www.sefaria.org/api/texts/versions/Midrash_Tanchuma_Buber) |
+| PdRK / Pesikta Rabbati / Tanna de-Vei Eliyahu / Midrash Tehillim / Yalkut | No published full translation listed: the Sefaria Community Translation (CC0; license field blank for Midrash Tehillim) plus small contributed items, e.g. "Rabbi Mike Feuer, Jerusalem Anthology" (CC-BY) and, on PdRK, a "Google Translate" version (unknown) | PdRK: Mandelbaum (CC-BY); others: tora.ws / Daat (PD); Yalkut on Torah: Torat Emet (CC-BY-NC) | [ver](https://www.sefaria.org/api/texts/versions/Pesikta_DeRav_Kahana), [ver](https://www.sefaria.org/api/texts/versions/Yalkut_Shimoni_on_Torah), [ver](https://www.sefaria.org/api/texts/versions/Midrash_Tehillim) |
 | PRE | Friedlander 1916 (PD) | Sefaria Vocalized (PD) | [ver](https://www.sefaria.org/api/texts/versions/Pirkei_DeRabbi_Eliezer) |
 | Derekh Eretz Rabbah / Zuta | Soncino (Cohen) 1965 (CC-BY) | Vilna 1883 (PD) | [ver](https://www.sefaria.org/api/texts/versions/Tractate_Derekh_Eretz_Rabbah) |
-| Emunot ve-De'ot | Community translation only | Leipzig 1864 (PD) | [ver](https://www.sefaria.org/api/texts/versions/HaEmunot_veHaDeot) |
+| Emunot ve-De'ot | Sefaria Community Translation (CC0); Zachary Kleiman's translation of the Introduction only, titled "A Creative Commons Translation" but with license field "unknown"; a "google translate" version (unknown) | Leipzig 1864 (PD) | [ver](https://www.sefaria.org/api/texts/versions/HaEmunot_veHaDeot) |
 | Chovot HaLevavot | Hyamson 1925 (PD); Sebag (CC-BY) | Sefaria Vocalized (CC0); Warsaw 1875 and Amsterdam 1768 (PD) | [ver](https://www.sefaria.org/api/texts/versions/Duties_of_the_Heart) |
 | Kuzari | Hirschfeld 1905 (PD) | Ibn Tibbon via Project Ben-Yehuda (CC-BY-SA); Even Shmuel 1973 (unknown); Judeo-Arabic (PD) | [ver](https://www.sefaria.org/api/texts/versions/Kuzari) |
-| Guide | Friedländer 1903 and a revised version (PD) | Ibn Tibbon (PD); Makbili/Gershuni 2024 (unknown, **default Hebrew**); Judeo-Arabic (Paris 1856) | [ver](https://www.sefaria.org/api/texts/versions/Guide_for_the_Perplexed) |
+| Guide | Friedländer 1903 and a revised version (PD) | Ibn Tibbon (PD); Makbili/Gershuni 2024 (unknown, **default Hebrew**); Judeo-Arabic, Paris 1856 (unknown) | [ver](https://www.sefaria.org/api/texts/versions/Guide_for_the_Perplexed) |
 | Eight Chapters | Gorfinkle (PD) | Gorfinkle edition and Wikisource (PD) | [ver](https://www.sefaria.org/api/texts/versions/Eight_Chapters) |
 | Perek Chelek introduction | Abelson, "Maimonides on the Jewish Creed" (unknown; en.wikisource) | Vilna (PD) | [ver](https://www.sefaria.org/api/texts/versions/Rambam_on_Mishnah_Sanhedrin) |
 | Mishneh Torah (Madda) | Touger (CC-BY-NC); Hyamson 1937–49 (PD); Glazer 1927 (PD) | Torat Emet (CC-BY-NC); Wikisource (CC-BY-SA) | [ver](https://www.sefaria.org/api/texts/versions/Mishneh_Torah%2C_Repentance) |
@@ -348,14 +352,14 @@ Sefaria nonetheless carries a substantial openly licensed layer: public-domain E
 | Sefer HaIkkarim | Husik, JPS 1929 (CC-BY) | Edition marked CC-BY (via NLI) | [ver](https://www.sefaria.org/api/texts/versions/Sefer_HaIkkarim) |
 | Derashot HaRan | Silverstein (CC-BY) | Wikisource (unknown) | [ver](https://www.sefaria.org/api/texts/versions/Derashot_HaRan) |
 | Sha'arei Teshuvah | Nataf 2020 (CC0) | Sefaria Vocalized (CC0); Torat Emet (CC-BY-NC) | [ver](https://www.sefaria.org/api/texts/versions/Sha'arei_Teshuvah) |
-| Sefer Chasidim | Singer 1971 (partial; CC-BY) | Zhitomir 1857 (PD) | [ver](https://www.sefaria.org/api/texts/versions/Sefer_Chasidim) |
+| Sefer Chasidim | Singer 1971, *Medieval Jewish Mysticism* (CC-BY) | Zhitomir 1857 (PD); Bologna (unknown, from HebrewBooks) | [ver](https://www.sefaria.org/api/texts/versions/Sefer_Chasidim) |
 | Orchot Tzaddikim | Seymour J. Cohen 1982 (CC-BY) | Wikisource vocalized (CC-BY-SA) | [ver](https://www.sefaria.org/api/texts/versions/Orchot_Tzadikim) |
 | Sefer HaYashar (ethical) | Seymour J. Cohen 1973 (CC-BY) | Torat Emet (CC-BY-NC) | [ver](https://www.sefaria.org/api/texts/versions/Sefer_HaYashar) |
 | Sefer HaChinukh | Nataf 2018 (CC0) | Sefaria Vocalized (CC0) | [ver](https://www.sefaria.org/api/texts/versions/Sefer_HaChinukh) |
 | Reishit Chokhmah | Community translation | Hamesorah 2005 (CC-BY-NC) | [ver](https://www.sefaria.org/api/texts/versions/Reshit_Chokhmah) |
 | Shelah | Munk (CC-BY) | Amsterdam 1698 base (PD) | [ver](https://www.sefaria.org/api/texts/versions/Shenei_Luchot_HaBerit) |
 | Kav HaYashar | Metsudah 2007 (CC-BY) | Frankfurt 1705 (PD) | [ver](https://www.sefaria.org/api/texts/versions/Kav_HaYashar) |
-| Maharal works | Community translation only | Hartman / Machon Yerushalayim annotated editions (mostly marked PD; Tiferet Yisrael CC-BY-NC) | [ver](https://www.sefaria.org/api/texts/versions/Gevurot_Hashem), [ver](https://www.sefaria.org/api/texts/versions/Tiferet_Yisrael) |
+| Maharal works | Mostly the Sefaria Community Translation (CC0) only. Derekh Chayyim also has "Sefaria Edition 2021 by R. Francis Nataf" (license field "unknown") | Hartman / Machon Yerushalayim annotated editions (2005–2020): Gevurot Hashem, Netivot Olam and Derekh Chayyim marked PD, Tiferet Yisrael CC-BY-NC — inconsistent for editions this recent | [ver](https://www.sefaria.org/api/texts/versions/Gevurot_Hashem), [ver](https://www.sefaria.org/api/texts/versions/Tiferet_Yisrael), [ver](https://www.sefaria.org/api/texts/versions/Derekh_Chayyim) |
 | Mesillat Yesharim | Sebag (CC-BY) | Sefaria Vocalized (CC0) | [ver](https://www.sefaria.org/api/texts/versions/Mesillat_Yesharim) |
 | Derekh Hashem | Nataf 2019 (CC-BY) | Manuscript EH 47 C 32 (PD) | [ver](https://www.sefaria.org/api/texts/versions/Derekh_Hashem) |
 | Kalach Pitchei Chokhmah | Greenbaum 2005 (CC-BY-NC) | grimoar.cz (PD) | [ver](https://www.sefaria.org/api/texts/versions/Kalach_Pitchei_Chokhmah) |
@@ -364,7 +368,7 @@ Sefaria nonetheless carries a substantial openly licensed layer: public-domain E
 | Zohar | Soncino 1933 (PD); **no Pritzker version listed** | Vocalized Zohar 2013 (unknown); Sulam 1945 (unknown) | [ver](https://www.sefaria.org/api/texts/versions/Zohar) |
 | Tikkunei Zohar | David Solomon (Margalya, 2024; CC-BY-NC) | Constantinople 1740 (CC-BY-NC); vocalized (PD) | [ver](https://www.sefaria.org/api/texts/versions/Tikkunei_Zohar) |
 | Sha'arei Orah | Amiram and Yehudah Markel 2023 (CC-BY) | grimoar.cz (PD) | [ver](https://www.sefaria.org/api/texts/versions/Sha'arei_Orah) |
-| Pardes Rimonim / Or Ne'erav | Ira Robinson's Or Ne'erav 1994 (CC-BY) | Koretz 1780 and grimoar.cz (PD) | [ver](https://www.sefaria.org/api/texts/versions/Pardes_Rimmonim), [ver](https://www.sefaria.org/api/texts/versions/Ohr_Ne'erav) |
+| Pardes Rimonim / Or Ne'erav | Ira Robinson's Or Ne'erav 1994 (CC-BY). Pardes has only the Community Translation (CC0) and an "AI Pardes" version sourced from chatgpt.com (unknown) | Pardes: Koretz 1780 and grimoar.cz (PD). Or Ne'erav: Fürth 1701 and grimoar (PD) | [ver](https://www.sefaria.org/api/texts/versions/Pardes_Rimmonim), [ver](https://www.sefaria.org/api/texts/versions/Ohr_Ne'erav) |
 | Tomer Devorah | Nataf 2019 (CC0) | Torat Emet (CC-BY-NC) | [ver](https://www.sefaria.org/api/texts/versions/Tomer_Devorah) |
 | Etz Chaim / Sha'arei Kedusha | Markel's Sha'arei Kedusha 2013 (CC-BY) | grimoar.cz (PD) | [ver](https://www.sefaria.org/api/texts/versions/Sefer_Etz_Chaim), [ver](https://www.sefaria.org/api/texts/versions/Sha'arei_Kedusha) |
 
@@ -374,33 +378,32 @@ Sefaria nonetheless carries a substantial openly licensed layer: public-domain E
 - Daat.ac.il supplies Bereshit Rabbah, Tanna de-Vei Eliyahu Zuta and Ein Yaakov (marked PD) — [Sefaria ver, Bereshit Rabbah](https://www.sefaria.org/api/texts/versions/Bereshit_Rabbah), [Sefaria ver, Ein Yaakov](https://www.sefaria.org/api/texts/versions/Ein_Yaakov).
 - HebrewBooks.org is cited as the source of the Bologna Sefer Chasidim and the first edition of Emden's Mitpachat — [Sefaria ver, Sefer Chasidim](https://www.sefaria.org/api/texts/versions/Sefer_Chasidim), [Sefaria ver, Mitpachat](https://www.sefaria.org/api/texts/versions/Mitpachat_Sefarim).
 - The Bar-Ilan Responsa Project (responsa.co.il) is cited for Midrash Mishlei (license unknown) — [Sefaria ver, Midrash Mishlei](https://www.sefaria.org/api/texts/versions/Midrash_Mishlei).
-- Torat Emet texts carry CC-BY-NC on Sefaria (Midrash Rabbah, Mishneh Torah, Yalkut on Torah, Pirkei Avot) — [Sefaria ver, Midrash Rabbah](https://www.sefaria.org/api/texts/versions/Vayikra_Rabbah).
+- Most Torat Emet texts carry CC-BY-NC on Sefaria (Midrash Rabbah, Mishneh Torah, Yalkut on Torah, Pirkei Avot, Sha'arei Teshuvah, Tomer Devorah, the ethical Sefer HaYashar), but not all: the Torat Emet Tanchuma and Bahir are marked Public Domain and its Sefer HaChinukh "unknown". License has to be checked per version, not per source — [Sefaria ver, Midrash Rabbah](https://www.sefaria.org/api/texts/versions/Vayikra_Rabbah), [Sefaria ver, Tanchuma](https://www.sefaria.org/api/texts/versions/Midrash_Tanchuma), [Sefaria ver, Sefer HaChinukh](https://www.sefaria.org/api/texts/versions/Sefer_HaChinukh).
 
 #### Works in scope NOT found in Sefaria's table of contents (5 Dec 2026)
-- Alshich's Torah commentary (Torat Moshe).
-- Maharal's Derekh Chaim.
-- Ramban's Torat Hashem Temimah.
+Method: I searched all 6,677 TOC titles by English and Hebrew name variants. An earlier pass had also listed Alshich's Torah commentary and Maharal's Derekh Chaim here; both turned out to be on Sefaria, as "Alshekh on Torah" and "Derekh Chayyim". A title missing from this check may still exist under an unexpected romanization.
+- Ramban's Torat Hashem Temimah ("Torah Temimah" on Sefaria is Epstein's later work).
 - Abarbanel's Rosh Amanah.
 - Ibn Daud's Emunah Ramah and Sefer HaKabbalah.
 - Ibn Gabirol's Mekor Chayim.
 - Midrash HaGadol.
-- The Rashash's Nehar Shalom.
+- Sharabi's works (Nahar Shalom, Rehovot HaNahar, his siddur).
 - Modena's Ari Nohem.
 - Source: [Sefaria TOC API](https://www.sefaria.org/api/index).
 
 ### Inferences
 - **Safest license layer.** For an AI skill that quotes or redistributes text, the lowest-risk layer is PD + CC0 + CC-BY (attribution needed) + CC-BY-SA (share-alike). CC-BY-NC (Torat Emet, Touger, Strickman–Silver, Hamesorah, Margalya) needs a non-commercial check. "Unknown" versions should not be redistributed. Many "unknown" entries are user-contributed fragments (e.g., excerpts from source sheets), not full translations.
 - **Version labels matter.** Because Sefaria's default Hebrew for the Guide is a modern 2024 translation with an unknown license, the skill should explicitly request the Ibn Tibbon version when quoting medieval Hebrew. It should label translations by translator (Ibn Tibbon / Kafih / Schwarz / Gershuni), because wording and even chapter order differ (e.g., Even Shmuel reorders the Kuzari).
-- **Machine translations.** AI-assisted translations now present on Sefaria (Kli Yakar 2026, marked ✧) should be labeled as such when ranking translation reliability.
+- **Machine translations.** Machine-generated or AI-assisted English now sits beside human translations on Sefaria: the edited Kli Yakar 2026 (marked ✧, CC-BY), "AI Pardes" (chatgpt.com, unknown), and "Google Translate" versions of Emunot ve-De'ot and Pesikta de-Rav Kahana. They should be labeled and ranked below human translations. Only the Kli Yakar one carries an open license.
 
 ### Gaps
 - I could not verify:
-  - Barry Kogan's English Kuzari (often cited as Yale, 2024).
-  - English Chovot translations by Mansoor (1973) and Haberman (Feldheim).
+  - Barry Kogan's English Kuzari (often cited as Yale, 2024). Neither Wikipedia article on the Kuzari mentions it.
   - Weiss–Butterworth's *Ethical Writings of Maimonides* (1975).
-  - English translations of Iggeret Teiman and the Treatise on Resurrection by Halkin and Hartman (JPS, 1985).
+  - Whether Halkin and Hartman's *Crisis and Leadership: Epistles of Maimonides* (JPS 1985) includes the Treatise on Resurrection. The book itself is confirmed as a source cited in the Epistle to Yemen article.
   - Seymour Feldman's possible role with Albo.
-  - The publisher of Goodman–Lieberman (en.wiki says only "Vanderbilt University, 2024"; Stanford University Press is likely but unverified).
-- Kafih's Guide date conflicts (1972 vs. 1977); I found no tie-breaking source.
+  - The publisher of Goodman–Lieberman. en.wiki says only that the translators are "of Vanderbilt University" (2024); I did not confirm the publisher.
+  - Whether daat.ac.il's full text of Kafih's Emunot ve-De'ot translation is licensed for reuse.
+- Kafih's Guide date conflicts (1972 per he.wiki vs. 1977 per en.wiki), as does Ibn Tibbon's Guide (1204 per SEP and en.wiki vs. 1224 per he.wiki). For Ibn Tibbon, SEP's account (first edition 1204, revision 1213) is the most specific and should be preferred. For Kafih I found no tie-breaking source.
 - I did not determine whether Sefaria has added the Pritzker Zohar under another title. Search found no Sefaria–Pritzker license information.
 - I did not fetch holdings lists for Otzar HaChochma, HebrewBooks or the Bar-Ilan Responsa Project for these works; digital-access depth is covered by another researcher.
