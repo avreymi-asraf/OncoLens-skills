@@ -186,3 +186,333 @@ Reliability varies widely, and the traditions themselves warn about it:
 - No systematic scholarly study of the reliability of "shemu'ot" literature was found beyond Brown (2022) and Kaplan (1999). Brown's article was not read.
 
 ---
+
+## 4. Special genres
+
+### Takeaway
+Several sub-genres look like responsa but differ in how the answer was obtained or what it is for:
+- **Revelation:** dream responsa.
+- **Subject matter:** kabbalistic and theological responsa.
+- **Crisis setting:** Holocaust responsa and mass-agunah rulings after wars.
+- **Fictional or engineered questions:** constructed questions.
+- **Humour:** Purim parodies.
+- **Who answers:** women respondents.
+
+Each needs its own label. Dream answers have no priority over reasoned rulings. Kabbalistic answers are authoritative mainly within Sephardi and kabbalistic traditions. Crisis responsa are often deliberately lenient, decided *bi-she'at ha-dechak* or *le-hatir agunot*, and tied to their facts. Purim pieces are not law.
+
+### Cited Findings
+- **She'elot u-Teshuvot min HaShamayim.**
+  - R. Yaakov HaLevi of Marvège (early 13th c.) obtained answers through "dream questions". Later works quote it widely; the Radbaz cites it often.
+  - The Chida weighed it against *lo ba-shamayim hi*. Some held one may not rule by it.
+  - R. Ovadia Yosef (Yabia Omer I, OC 41): dream rulings may be used, but they have no priority over ordinary rulings, and a sage may disagree on his own reasoning.
+  - The famous answer on the order of the tefillin passages is "these and these are the words of the living God".
+  - Critical edition: R. Reuven Margaliot (Lvov 1926; Mossad HaRav Kook 1957).
+  — [v] ([Hamichlol, שו"ת מן השמים](https://www.hamichlol.org.il/%D7%A9%D7%95%22%D7%AA_%D7%9E%D7%9F_%D7%94%D7%A9%D7%9E%D7%99%D7%9D)). The Sefaria text (70 simanim) is already in `responsa_genre_geonim_rishonim.md`.
+- **Kabbalistic responsa: Torah Lishmah.**
+  - Responsa covering all four sections of the Shulchan Arukh plus kabbalah and customs. They are signed "Yechezkel Kachli", which equals "Yosef Chaim" in gematria, and the Ben Ish Chai presented himself as copying them from a manuscript of 1682.
+  - The first printing (1973) had 525 of 622 responsa; later editions added 74.
+  - Most later authorities accept the Ben Ish Chai's authorship, on the grounds of anachronisms, the Baghdad setting and parallels; R. Mazuz, R. Waldenberg and R. Sternbuch are among them. R. Ovadia Yosef noted contradictions with his other works. R. Yitzchak Yosef wrote that one should not rule from it, and also left the authorship in doubt.
+  - Moshe Koppel's computational authorship study (*Yeshurun* 23) supports a single author.
+  — [v] ([HW תורה לשמה (ספר)](https://he.wikipedia.org/wiki/%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A9%D7%9E%D7%94_(%D7%A1%D7%A4%D7%A8)))
+  - The Yeshiva.org.il wiki lists a "Sod Yesharim" section of kabbalah responsa *within Torah Lishmah* [v-secondary] ([Wikiyeshiva](https://www.yeshiva.org.il/wiki/index.php/%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A9%D7%9E%D7%94_(%D7%A9%D7%95%22%D7%AA))). That *Rav Pe'alim* (4 vols, Jerusalem 1901–1912) also closes its parts with "Sod Yesharim" kabbalistic responsa is (bk); the search did not confirm it.
+  - Halacha Yomit (R. Ovadia Yosef's school) says the accepted view is that he wrote it, "though there are no clear proofs" [v-secondary] ([Halacha Yomit Q&A 299](http://halachayomit.co.il/QuestionDetails.aspx?ID=299)).
+- **Hashkafa and aggadah responsa.** The Rambam's *iggerot* (§1), and the hashkafa sections of letter collections (§1), are the main channel. Formal collections also answer theological questions; that Radbaz's and Chavot Yair's responsa on aggadah and belief are examples is (bk). Many Ask-the-Rabbi sites have "emunah" categories (`responsa_modern_1900_present.md` Q3).
+- **Holocaust responsa.** The respondents are already in `responsa_modern_1900_present.md` Q1c. The English anthology is Robert Kirschner, *Rabbinic Responsa of the Holocaust Era* (1985) (bk; see §7).
+- **Agunah responsa after wars and disasters.**
+  - **Yom Kippur War precedent.** R. Ovadia Yosef headed a special court with IDF Chief Rabbi Mordechai Piron and R. Gad Navon. It decided close to 1,000 files of soldiers' widows, at times on circumstantial evidence, and his long responsum is in *Yabia Omer* [v-secondary] ([Ynet, 24 Dec 2023](https://www.ynet.co.il/judaism/article/hkefhobv6); [Mashav, 12 Mar 2025](https://mashav.tv/articles/agunot/)). The Dakar submarine (1968) is another precedent [v-secondary] ([Calcalist, 30 Nov 2023](https://www.calcalist.co.il/local_news/article/hkbyr0rrt)).
+  - **After 7 October 2023.**
+    - Chief Rabbi R. Yitzchak Yosef, as President of the Great Rabbinical Court, ruled after a session with security and forensic officials and the IDF Chief Rabbi that several hostages could be declared fallen. This allowed shiv'ah and freed their wives [v-secondary] ([Kikar HaShabbat, 2 Dec 2023](https://www.kikar.co.il/haredim-news/s51yyc)).
+    - R. David Lau set up a special panel (Lau, R. Eliezer Igra, R. Tzvi Ben Yaakov) for war agunah files [v-secondary] ([Ynet](https://www.ynet.co.il/judaism/article/hkefhobv6)).
+    - The director of the rabbinical courts, R. Eli Ben Dahan, said technology resolved most cases [v-secondary] ([Arutz 7, 3 Jan 2024](https://www.inn.co.il/flashes/969681)).
+    - Methods reported: DNA, dental records and fingerprints, and IDF rabbinate determinations of death from vital organs, tissue or blood quantity [v-secondary] ([Mashav](https://mashav.tv/articles/agunot/)). R. Yitzchak Yosef later said Shin Bet footage from Gaza helped [v-secondary] ([Emess, 9 Sep 2025](https://www.emess.co.il/radio/1760726)).
+    - No published collected responsa volume from these files was found.
+- **Constructed questions.**
+  - **Terumat HaDeshen** (R. Yisrael Isserlein, d. 1460): its 354 responsa are, "as later poskim wrote as known", questions he composed himself in order to answer them. Parallels in *Leket Yosher* that carry the questioners' names suggest he styled real questions to fit his answers, so details in the question wording are significant [v] ([Hamichlol, רבי ישראל איסרלן](https://www.hamichlol.org.il/%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%90%D7%99%D7%A1%D7%A8%D7%9C%D7%99%D7%9F)).
+  - **Sha'agat Aryeh** is the parallel case (§2).
+  - **The forgery case.** Saul Berlin's *Besamim Rosh* is already flagged in the earlier note.
+- **Purim parody responsa** (bk). Mock responsa, and "Purim Torah" sections in yeshiva and community publications and on Q&A sites, use the form for humour. They must never be retrieved as law (see §6 on Mi Yodeya).
+- **Women as respondents.**
+  - *Historical.* Isserlein's wife Shendlin wrote a full Yiddish responsum on niddah in her husband's name [v] ([Hamichlol](https://www.hamichlol.org.il/%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%90%D7%99%D7%A1%D7%A8%D7%9C%D7%99%D7%9F)). Asenath Barazani (Mosul, c. 1590–1670) headed a yeshiva; she left letters and a petition but no known responsa [v-secondary] ([JVL/EJ](https://jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0003_0_02012.html)).
+  - *Modern.*
+    - Yoatzot Halacha / Nishmat HaBayit are already in Q3.
+    - Ohr Torah Stone's five-year program certifies women as *morot hora'ah*.
+    - In July 2025 Israel's High Court required the Chief Rabbinate to let women sit its exams. Three women then sat an exam, but the Rabbinate still does not ordain women or recognize their halakhic authority.
+    — [v-secondary] ([JTA](https://www.jta.org/quick-reads/a-liberal-orthodox-education-organization-certifies-a-female-decisor-of-jewish-law); [Religion News Service, 20 Nov 2025](https://religionnews.com/2025/11/20/orthodox-judaism-is-making-space-for-womens-religious-leadership-even-without-traditional-ordination/))
+
+### Inferences
+- **Labels the skill should attach:** "obtained by dream; non-binding per the poskim"; "kabbalistic responsum; authority mainly in Sephardi or kabbalist practice"; "authorship disputed" (Torah Lishmah); "crisis ruling (agunah / wartime), fact-bound"; "constructed question"; "parody — not halakha".
+- **Agunah rulings.** Cite the beit din, its date and the specific evidentiary basis. Never generalize a mass-agunah leniency to an ordinary missing-person case.
+- **Women respondents.** Attribute answers by women halakhic advisers to them and their institution. Note that their standing is accepted in some communities and not in others; the Chief Rabbinate does not recognize it.
+
+### Gaps
+- Not verified: Rav Pe'alim's "Sod Yesharim" sections; a published collection of post-7-October agunah rulings; bibliographic data for Kirschner (1985); any compiled women's responsa volume beyond Nishmat HaBayit.
+- No Purim-parody example was verified.
+
+---
+
+## 5. Torah journals (kovtzim torani'im) as a responsa channel
+
+### Takeaway
+Since the early 18th century, rabbinic periodicals have been a forum where rabbis put questions to colleagues and printed responsa, debates and unpublished manuscripts. Many responsa appeared first in a journal, and only later, if at all, in the author's own collection. Most journals mix responsa, halakhic essays (*ma'amarim*) and *hiddushim*; few print responsa only. Indexes split by world:
+- RAMBI covers academic articles.
+- RAMBISH and Kotar cover Torah journals.
+- Asif is a full-text platform for Religious-Zionist journals.
+
+### Cited Findings
+- **The first journals carried responsa** [v] ([HW, כתב עת תורני](https://he.wikipedia.org/wiki/%D7%9B%D7%AA%D7%91_%D7%A2%D7%AA_%D7%AA%D7%95%D7%A8%D7%A0%D7%99)).
+  - Ferrara 1715: three issues, each a student's responsum written under R. Yitzchak Lampronti.
+  - Amsterdam *Pri Etz Chaim* (from 1728): 13 volumes, 953 *simanim* of articles and responsa from the Etz Chaim yeshiva, 1691–1807.
+  - *Shomer Tziyon HaNe'eman* (Altona 1846–1857): more than 200 issues, under R. Yaakov Ettlinger.
+  - Late-19th-century titles: *Ittur Soferim* (R. Kook, 1888–89), *Knesset Chachmei Yisrael* (1892–1900), *HaMe'asef* (Jerusalem 1896–1914), *Va'ad Chachamim* (1898–1904).
+  - Printed critiques of articles gave some check on quality, though there was no formal peer review.
+- **Hungarian question-and-answer journals.**
+  - *Tel Talpiot* (Vác 1892–1938; last issue 1944; R. David Tzvi Katzburg). Rabbis in small communities posed questions to its readers. It ran debates on civil marriage (5654), conversion for the sake of marriage (5661, with R. Glasner), cremation (5661), Zionism (vol. 12), French conditional kiddushin (5667), and WWI soldiers (5674, vol. 23 §91). It has its own index, *Tel Talpiot Mafte'ach* [v] ([HW](https://he.wikipedia.org/wiki/%D7%AA%D7%9C_%D7%AA%D7%9C%D7%A4%D7%99%D7%95%D7%AA)).
+  - *Vayelaket Yosef* (Munkács 1899–1918, R. Yosef HaKohen Schwartz) had a manuscripts section, "Siftei Yeshenim" [v] ([HW](https://he.wikipedia.org/wiki/%D7%95%D7%99%D7%9C%D7%A7%D7%98_%D7%99%D7%95%D7%A1%D7%A3)).
+  - Satmar's *Beit Va'ad LaChachamim* (1922–1940, ed. R. Yosef Shimon Pollak) listed "שו"ת להלכה למעשה" among its aims. In 5698 it was renamed *She'elot u-Teshuvot Beit Va'ad LaChachamim* [v] ([R. Eitam Henkin, Machon Shlomo Oman](https://www.machonso.org/mishol/item.asp?id=1086)).
+- **United States.**
+  - *HaPardes* (Warsaw 1913; Chicago from 1927; R. Shmuel Aharon Pardes, later edited by R. Simcha Elberg) was a quasi-organ of the Agudat HaRabbanim. It printed Torah articles by contemporary rabbis and unpublished manuscripts [v] ([HW](https://he.wikipedia.org/wiki/%D7%94%D7%A4%D7%A8%D7%93%D7%A1); [EJ via Encyclopedia.com](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/pardes-shmuel-aharon)).
+  - *HaMaor* (Brooklyn, from Adar 5710/1950) was founded and edited by R. Meir Amsel until 2007, and had more than 450 issues by 2014. "Many halakhic rulings" first appeared in it. Contributors included R. Moshe Feinstein, R. Shlomo Zalman Braun and R. Ephraim Greenblatt. Its jubilee volume is titled *She'elot u-Teshuvot HaMaor* (NY 5727) [v] ([HW](https://he.wikipedia.org/wiki/%D7%94%D7%9E%D7%90%D7%95%D7%A8_(%D7%91%D7%A8%D7%95%D7%A7%D7%9C%D7%99%D7%9F))).
+  - *Talpiot* (NY 1944–1965, Yeshiva University) is an essay journal; it first published "Ish HaHalakhah" [v] ([Hamichlol](https://www.hamichlol.org.il/%D7%AA%D7%9C%D7%A4%D7%99%D7%95%D7%AA_(%D7%A8%D7%91%D7%A2%D7%95%D7%9F))).
+  - *Tradition* (RCA, from 1958) is an essay journal. Its long-running "Survey of Recent Halakhic Literature" by R. J. David Bleich is a digest of rulings printed in the journals. The archive of 2,000+ items is open access except the two newest issues [v] ([Tradition archives](https://traditiononline.org/archives/)).
+  - *Hakirah* (Flatbush) is an essay journal with free PDFs [v] ([vol. 34, 2023](https://hakirah.org/Vol34Rakeffet.pdf)).
+- **Israel.**
+  - *Moriah*, Machon Yerushalayim's journal [v-secondary] ([chabad.info interview](https://chabad.info/magazine/648264/)).
+  - *HaMa'ayan* issue 211 includes a responsum by R. Ovadia Yosef [v] (Asif journal listing, exact URL not recorded).
+  - *Techumin*, *Yeshurun*, *Kovetz Beit Aharon VeYisrael*, *Assia* and the *Journal of Halacha and Contemporary Society* (JHCS) are described in `halakha_codes_shulchan_arukh_onward.md`.
+- **Indexes.**
+  - **RAMBI** (National Library of Israel, from 1966) [v] ([NLI](https://www.nli.org.il/en/research-and-teach/catalogs/bibliographic-databases/rambi), via search snippet).
+    - About 350,000 records from about 21,000 sources by the end of 2013.
+    - Selective and academic; has a category for rabbinic literature and halakha.
+    - Free.
+  - **RAMBISH** (rambish.org.il, from 2008, Yaakov Neuman) [v] ([About](https://rambish.org.il/about.php)).
+    - Private, free and ad-free.
+    - Indexes articles in hundreds of Torah journals, with descriptions, keywords and links.
+    - Built because RAMBI omits most yeshiva journals.
+  - **Kotar**: about 10,000 scanned articles from hundreds of Torah journals, 1970–2003, with a 24,000-topic index. Part of Bar-Ilan's Responsa Project from version 21 [v] ([HW, מאגר תורני](https://he.wikipedia.org/wiki/%D7%9E%D7%90%D7%92%D7%A8_%D7%AA%D7%95%D7%A8%D7%A0%D7%99)).
+  - **Asif** (asif.co.il, founded 2014 by R. Eyal Reznikovitz).
+    - More than 25,000 items in about 2,500 categories, from about 60 journals, including *Ma'aliyot*, *Alon Shvut*, *Emunat Itecha*, *Assia* and *Tzomet*.
+    - Terms: personal use only; content may not be stored in other databases [v] ([Asif](https://asif.co.il/)).
+  - **Otzar HaChochma** (about 151,000 books and journal issues as of January 2026) and **HebrewBooks** hold many journal runs. Cite them only; do not fetch [v-secondary] ([HW, מאגר תורני](https://he.wikipedia.org/wiki/%D7%9E%D7%90%D7%92%D7%A8_%D7%AA%D7%95%D7%A8%D7%A0%D7%99)).
+
+### Inferences
+- **Authority tier.**
+  - A responsum by a recognized posek printed in a journal carries the weight of one in his collection.
+  - Check whether he revised it when he later collected it, and cite both versions.
+  - A journal essay is analysis, not a ruling.
+  - Label each item "journal responsum" or "journal essay".
+- **Citation.** Give the author, journal title, volume and issue, year, and *siman* or page.
+- **Retrieval route for the skill.**
+  - RAMBISH for Torah journals (free, broadest coverage).
+  - RAMBI for academic work.
+  - Kotar inside Bar-Ilan.
+  - Asif for reading Religious-Zionist journals, without ingesting them.
+  - Bleich's *Tradition* surveys for English digests.
+
+### Gaps
+- Current status not verified (bk): *Moriah*, *Ohr Yisrael* (Monsey), *Yagdil Torah*, *Or HaMizrach*, *Beit Yitzchak*, and yeshiva and Hasidic court *kovtzim*.
+- No count was found of how many responsa first appeared in journals.
+- RAMBISH's coverage figures were not found.
+
+---
+
+## 6. Media channels: radio, newsletters, SMS/WhatsApp, hotlines, Q&A sites, AI
+
+### Takeaway
+Since the late 1960s, rulings have moved through radio, weekly synagogue newsletters (*alonim*), text messages, telephone and WhatsApp hotlines, and websites. Some of this output later became formal printed responsa:
+- *Yechaveh Da'at*
+- *Bemareh HaBazak*
+- *Short & Sweet* / *Piskei Shlomo*
+- *Headlines*
+
+Much of it is never published, so it cannot be retrieved. The channel does not change who the respondent is. It does change the form: answers are brief and fact-poor, often anonymous, and sometimes not from a rabbi at all.
+
+### Cited Findings
+- **Radio to book: *Yechaveh Da'at*.** This confirms and refines the existing note [v].
+  - Kol Yisrael's "Pinat HaHalacha" began after R. Ovadia Yosef became Chief Rabbi of Tel Aviv in June 1969 ([Makor Rishon, Yoel Rappel, 18 Oct 2023](https://www.makorrishon.co.il/magazine/local-magazine/article/250167)).
+    - Listeners sent questions on postcards, and 3–6 were chosen for each programme. Each recording ran 29 minutes. The programme was fortnightly at first, then weekly.
+    - R. Ovadia's introduction to the books says the questions were "broadcast every Erev Shabbat in Pinat HaHalacha", "בתוספת מרובה" (with much added).
+    - In the book, the question as broadcast and the closing ruling are kept, while the discussion of sources is much expanded.
+  - The feature ran within *Kabbalat Shabbat* on Reshet Aleph for about 15 years. Volume 1 appeared in 5737 ([Hamichlol](https://he.hamichlol.org.il/%D7%99%D7%97%D7%95%D7%94_%D7%93%D7%A2%D7%AA)). It was on air in the 1970s and 1980s ([News1, Eli Alon](https://www.news1.co.il/Archive/0024-D-128072-00.html)).
+  - According to Rappel, R. Ovadia answered without seeing the questions in advance, without books, and the broadcast was not edited ([BHOL, 5 Jul 2026](https://www.bhol.co.il/news/1732397)).
+- **Radio and podcast to book: *Headlines*.** Dovid Lichtenstein is a layman (a real-estate CEO who studied at the Mir). He wrote *Headlines 1* (OU Press, 462 pp.) and *Headlines 2–3* (Menucha). Volume 2 "includ[es] radio interviews with leading halachic experts" [v] ([OU Press](https://oupress.org/product/headlines-1/); [Eichler's](https://www.1800eichlers.com/products/headlines-volume-2/1807)). The weekly "Halacha Headlines" show itself is (bk).
+- **Newsletter columns** [v] ([HW, שאלות ותשובות](https://he.wikipedia.org/wiki/%D7%A9%D7%90%D7%9C%D7%95%D7%AA_%D7%95%D7%AA%D7%A9%D7%95%D7%91%D7%95%D7%AA)).
+  - R. Yosef Simcha Ginsburg's "Pinat HaHalacha" has run in Chabad's *Sichat HaShavua* since 5747 (1986). It was collected in 5773 as 2 volumes with more than 800 answers.
+  - "Shu"t SMS" has run since 2004 in *Olam Katan*, and later in *Ma'ayanei HaYeshua*, with R. Shmuel Eliyahu and R. Shlomo Aviner.
+  - "Shu"t Breslov" by R. Eliezer Shlomo Schick began online in 2012 and now fills 13 volumes.
+  - Eretz Hemdah's *Bemareh HaBazak* answers were sent by fax and collected in 8 volumes. Each answer was checked by the heads of the kollel and by R. Z. N. Goldberg and R. N. E. Rabinovitch.
+- **Text-message responsa.**
+  - R. Aviner answers about 200 texts a day. They were published as *Short & Sweet* (trans. R. Mordechai Tzion, 2012, 472 pp.) and *Piskei Shlomo* (3 vols, Hava Books, 2013).
+  - Gil Student's review lists the criticisms: a text message carries few facts, and a brief answer loses nuance. R. Aviner sends complex questions to a phone call. [v] ([Jewish Action, 2014](https://jewishaction.com/books/reviews/short-sweet-text-message-responsa-ha-rav-shlomo-aviner-shlita/))
+  - Researcher Sivan Leib-Jacobson found that leading Religious-Zionist rabbis receive about 1,500 questions a week, mostly from young people. Editors print about 50 a week, and many concern worldview rather than halakha [v] ([Jewish Ideas Daily, Y. Finkelman, 2012](http://jewishideasdaily.com/4452/features/text-message-halakhah/)).
+  - R. Aviner also answers listeners on a radio show and handles about 300 questions a day [v] ([Chava Books](https://www.chavabooks.co.il/en/about/)).
+- **Hotlines and WhatsApp.**
+  - **Kav HaHalacha HaSefaradi (Bnei Brak).** Runs 24 hours by phone (*3030), WhatsApp, SMS and email, with international English lines, and answers according to R. Ovadia's rulings. The site states: "questions and answers are not published on the site" [v] ([kavhalacha.co.il](https://kavhalacha.co.il/%D7%90%D7%95%D7%93%D7%95%D7%AA/%D7%A9%D7%90%D7%9C-%D7%90%D7%AA-%D7%94%D7%A8%D7%91); [English](https://en.kavhalacha.co.il/)).
+  - **Machon Hora'ah BeYisrael.** Runs a 24/6 line and receives "dozens" of questions a day. Its portal holds 763 Q&As, and it rules "according to the asker's custom" [v] ([beishoraah.co.il](https://beishoraah.co.il/)).
+  - **Hidabroot.** Runs WhatsApp and phone halakha lines [v] ([connect.hidabroot.org](https://connect.hidabroot.org/)).
+  - **Tzohar.** Launched an anonymous WhatsApp service, "Yesh Lecha Rav", in about August 2026. It has received hundreds of queries, many about faith and identity rather than halakha [v] ([N12, 29 Oct 2026](https://www.mako.co.il/news-n12_magazine/eb54fba84b900a10/Article-0c83387e8fd71a1027.htm)).
+- **Q&A websites (beyond those in Q3).**
+  - **Mi Yodeya (Stack Exchange).** A community Q&A site written by users, not an institution's rabbis.
+    - License: CC BY-SA 2.5 for posts before 8 Apr 2011, 3.0 until 2 May 2018, and 4.0 after that [v] ([help/licensing](https://judaism.stackexchange.com/help/licensing)).
+    - Purim Torah is allowed only from Rosh Chodesh Adar until a day or two after Purim. Posts must carry the tag `purim-torah-in-jest`, a "PTIJ:" title prefix and a disclaimer, and are closed after the season [v] ([Meta policy](https://judaism.meta.stackexchange.com/questions/797/purim-torah-policy-allowed-but-regulated)).
+  - **Aish.com "Ask the Rabbi".** A topic archive; it says replies usually come within a day [v] ([Aish](https://aish.com/ask-a-question/)).
+  - **JewishAnswers.org (Project Genesis / Torah.org).** An archive of "thousands of questions" [v] ([site](https://www.jewishanswers.org/)).
+  - **Kipa.** Cite only; do not fetch. See Q3 and `digital_corpora_and_ai.md`.
+- **AI answer services** are already covered elsewhere:
+  - Ohr Somayach AI: Q3.
+  - Sefaria Library Assistant, Aish Rabbi AI and Rav Dicta: `digital_corpora_and_ai.md`.
+  - Rabbinic positions and HalachaBench: `meta_halakha_rules_of_psak.md`.
+
+### Inferences
+- **Cite the book, not the broadcast.** Where a ruling exists in both forms (*Yechaveh Da'at*, *Piskei Shlomo*), the book is the authoritative version.
+- **SMS and hotline answers rank below a written responsum by the same rabbi.** Label them "brief answer, facts unknown".
+- **Unpublished hotline answers cannot be retrieved.** The skill should refer users to these services for personal questions, not cite them.
+- **Mi Yodeya.** Reuse requires attribution and share-alike. Cite it as community discussion, not as a ruling. Filter out the `purim-torah-in-jest` tag and "PTIJ:" titles.
+- **Labels:**
+  - "broadcast ruling (book version)"
+  - "SMS responsum (brief)"
+  - "hotline (unpublished)"
+  - "community Q&A (not rabbinic)"
+  - "AI output — not psak"
+
+### Gaps
+- Not verified:
+  - Halakha columns in the Haredi press (*Yated Ne'eman*, *Hamodia*, *Mishpacha*) (bk).
+  - Telegram channels.
+  - Moreshet.co.il.
+  - Video channels such as R. Yitzchak Yosef's Motzaei Shabbat shiur (bk).
+  - Any accuracy audit of hotline answers.
+- The *Revivim* column is described only in the existing note.
+
+---
+
+## 7. Translated anthologies (English), in brief
+
+### Takeaway
+Most English access to responsa comes through three kinds of work:
+- **Selections** of whole responsa (Freehof 1963, already noted; Finkel 1990).
+- **Topical translations** (Oshry 1983, Kirschner 1985, Tendler 1996).
+- **Analytical surveys** that summarize responsa (Bleich; *Crossroads*).
+
+All of these select and abridge, so check the Hebrew original before relying on details.
+
+### Cited Findings
+- **Finkel**, *The Responsa Anthology* (Northvale NJ: Jason Aronson, 1990; 209 pp.). It gives short biographies and representative responsa from the Geonim to the later Acharonim, with subject and author indexes [v] ([AJL, Recommended Judaica Reference Works 1991–92](https://ajlpublishing.org/index.php/jl/article/download/667/591)).
+- **Bleich**, *Contemporary Halakhic Problems* [v] ([Bleich CV, YU](https://www.yu.edu/sites/default/files/2018-09/Bleich_cv.pdf)).
+  - Vols I (1977), II (1983), III (1989) and IV (1995): Ktav / YU Press.
+  - Vol. V (2005): Targum.
+  - Vol. VI (2012): Ktav.
+  - On Sefaria (English), its license is listed as "unknown" [v] ([Sefaria API](https://www.sefaria.org/api/texts/versions/Contemporary_Halakhic_Problems,_Vol_I); [Digitized by Sefaria](https://www.sefaria.org/digitized-by-sefaria)).
+  - That it grew out of his *Tradition* surveys (§5) is (bk).
+- **Oshry**, *Responsa from the Holocaust* (Judaica Press, 1983). One English volume of excerpts from the five-volume *Mi-Ma'amakim*.
+  - He first wrote questions and answers on scraps of cement sacks in the Kovno ghetto and buried them. After the war he recovered 112 and re-researched and expanded them [v] ([JTA obituary, 2003](https://www.jta.org/2003/10/10/ny/rabbi-ephraim-oshry-89-wrote-holocaust-responsa); [Chabad.org](https://www.chabad.org/library/article_cdo/aid/275039/jewish/Responsa-From-the-Holocaust.htm)).
+- **Tendler**, *Responsa of Rav Moshe Feinstein*, vol. 1: *Care of the Critically Ill* (Ktav, 1996). On Sefaria, both the English and the matching Hebrew *Igrot Moshe* responsa are **CC-BY** [v] ([Sefaria API](https://www.sefaria.org/api/texts/versions/Care_of_the_Critically_Ill)).
+- **Already covered elsewhere.**
+  - Kirschner (1985): §4.
+  - Freehof's *Treasury*: `responsa_genre_geonim_rishonim.md`.
+  - Sefaria's "Responsa Anthology" (CC-BY): `responsa_acharonim_1500_1900.md`.
+  - *Crossroads* (English selections from Techumin): `halakha_codes_shulchan_arukh_onward.md`.
+- Eretz Hemdah's English Q&A volumes (*Living the Halachic Process*) are (bk).
+
+### Inferences
+- **Translations are access aids.** Cite the original (author, collection, volume, *siman*) and the translation separately, marked "translated / abridged".
+- **Bleich's chapters are scholarly analysis, not rulings.**
+- **Oshry's printed responsa are post-war reconstructions,** so say so when citing them.
+- **Licensing.** Tendler's volume is reusable with attribution (CC-BY on Sefaria). For Bleich, link only.
+
+### Gaps
+- Not verified: Kirschner's publication details; how many *Living the Halachic Process* volumes exist; partial English translations of *Yechaveh Da'at* and *Tzitz Eliezer* (bk).
+
+---
+
+## 8. Manuscripts and the Cairo Genizah
+
+### Takeaway
+Responsa are still being published for the first time from manuscripts and Genizah fragments. They appear in critical editions, in Torah-publisher editions that add "newly found" responsa, and in journal sections devoted to manuscripts (§5). Several major medieval collections turn out to contain responsa by other authors. The research platforms are free to view, but their images and data are licensed for non-commercial use only, so a skill can link to them but not ingest them.
+
+### Cited Findings
+- **Cambridge, Taylor-Schechter collection.**
+  - 193,000 fragments, the largest Genizah collection [v] ([CUL Genizah Unit](https://www.libraries.cam.ac.uk/collections-and-archives/special-collections/taylor-schechter-genizah-collection-and-research-unit)).
+  - All Taylor-Schechter items and the Genizah items in the library's Or. and Add. collections are online, plus just under 4,000 conserved Mosseri items [v] ([Cambridge Digital Library](https://cudl.lib.cam.ac.uk/collections/genizah/)).
+  - The Cambridge Digital Library is free and offers IIIF APIs [v] ([About](https://viewer.cudl.lib.cam.ac.uk/about/)).
+  - Its terms allow personal, non-commercial use. They forbid "systematically extract[ing]" content or creating "your own database that features substantial parts" of the site, except where an item carries an explicit reuse statement [v] ([Terms](https://cudl.lib.cam.ac.uk/terms)).
+- **Friedberg Genizah Project (FGP), now run by the Friedberg Jewish Manuscript Society (FJMS).**
+  - 739,868 images from 60 libraries, with catalogue entries, bibliography, crowd-sourced identifications and transcriptions, and automated suggestions for joining fragments. Launched in 2007 by Yaacov Choueka. Free, but registration is required [v] ([Princeton DPUL](https://dpul.princeton.edu/cairo_geniza/about/friedberg-genizah-project)).
+  - Terms: personal study and research only; no downloading or storing images without written consent; credit is required; users are asked to report their publications to FJMS [v] ([fjms.genizah.org](https://fjms.genizah.org/)).
+  - As of 2026, FGP data and some functions are moving to the NLI's Ktiv [v] ([PGP Resources](https://geniza.princeton.edu/en/about/resources/)).
+- **Princeton Geniza Project (PGP).**
+  - Covers documentary texts (letters, legal documents, accounts) out of roughly 400,000 Genizah fragments [v] ([Zenodo, 8 Jul 2025](https://zenodo.org/records/15839056)).
+  - Data is released as CSV exports on GitHub and Zenodo: 36,585 documents and 37,106 fragments, with IIIF links. One of its document types is "legal query or responsa".
+  - License: **CC BY-NC 4.0** [v] ([GitHub pgp-metadata](https://github.com/princetongenizalab/pgp-metadata); [Technical](https://geniza.princeton.edu/en/about/technical/)).
+- **NLI Ktiv / IMHM** holds about 95% of known Hebrew manuscripts; see `digital_corpora_and_ai.md`.
+- **Recent first publications from manuscripts.**
+  - Simcha Emanuel, *Teshuvot Maharam MiRothenburg VeChaveirav* (World Union of Jewish Studies, 2012): 2 volumes, 1,254 pages, **501 new responsa** from 13 manuscripts. Many are by other Tosafists or unidentified. Emanuel had earlier shown that the Prague edition includes material not by Maharam [v] ([Talmud Blog review by Pinchas Roth](https://thetalmud.blog/2012/02/14/simcha-emanuels-responsa-of-rabbi-meir-of-rothenburg-and-his-colleagues-review-by-pinchas-roth/); [Magnes](https://www.magnespress.co.il/book/%D7%AA%D7%A9%D7%95%D7%91%D7%95%D7%AA_%D7%9E%D7%94%D7%A8_%D7%9D_%D7%9E%D7%A8%D7%95%D7%98%D7%A0%D7%91%D7%A8%D7%92_%D7%95%D7%97%D7%91%D7%A8%D7%99%D7%95-3730)).
+  - Already in `responsa_genre_geonim_rishonim.md`:
+    - Emanuel, *Teshuvot HaGeonim HaChadashot* (1995; 2nd ed. 2019).
+    - Machon Yerushalayim editions: Maharik (1984, adding 50 newly found responsa), Rambam (2016, 2 vols), Ri Migash (2017).
+    - Mossad HaRav Kook's *Ziknei Yehuda* (1956, from a unique manuscript).
+  - Journals print single manuscript responsa: *Vayelaket Yosef*'s "Siftei Yeshenim", *HaPardes*, *HaMaor* (§5).
+
+### Inferences
+- **Frequency.** Judging from these examples, a manuscript-based responsa edition appears roughly every year or two, and single responsa appear in journals continually. The corpus of responsa by Rishonim is not closed.
+- **Attribution.** Medieval collections are composite. Cite responsa as "attributed to X in collection Y (edition Z)", and prefer critical editions when attribution matters.
+- **Labels.** Mark "first published from MS [shelfmark], [edition, year]". Flag Genizah fragments as possibly incomplete or joined from several pieces.
+- **Licensing.** Cambridge, FJMS and PGP all restrict commercial use or database-building. Link to them and quote briefly. PGP's metadata may be used for non-commercial purposes with attribution.
+
+### Gaps
+- Not verified: Machon Ofek's output; Mekize Nirdamim's *Kovetz Al Yad*; the count of responsa fragments in Cambridge; the Bodleian and JTS Genizah terms.
+- No systematic count was found of new manuscript responsa published per year.
+
+---
+
+## 9. Finding aids beyond the digests already covered
+
+### Takeaway
+Finding aids for responsa come in three layers:
+- **Bibliographies** say which books exist, in which editions, with which approbations (*haskamot*). The line runs Ben-Jacob (1880) → Friedberg (1928–56) → Vinograd (1993–95) → the *Bibliography of the Hebrew Book 1470–1960*, which is free at the NLI. For authors and books up to the 18th century there is the Chida's *Shem HaGedolim*.
+- **Topical encyclopedias and digests** summarize responsa by subject.
+- **Indexes to one collection or one school**, such as *Yad Moshe* and *Yalkut Yosef*.
+
+### Cited Findings
+- **Ben-Jacob**, *Otzar HaSefarim* (Vilna 1880, 678 pp.). Lists about 17,000 printed books and manuscripts in alphabetical order [v] ([HW, בית עקד ספרים](https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%AA_%D7%A2%D7%A7%D7%93_%D7%A1%D7%A4%D7%A8%D7%99%D7%9D_(%D7%A1%D7%A4%D7%A8)); [Jewish Books wiki](https://wiki.jewishbooks.org.il/mediawiki/wiki/%D7%90%D7%95%D7%A6%D7%A8_%D7%94%D7%A1%D7%A4%D7%A8%D7%99%D7%9D_%D7%91%D7%9F_%D7%99%D7%A2%D7%A7%D7%91)).
+- **Friedberg**, *Beit Eked Sefarim* [v] (same HW article).
+  - First edition (Antwerp 1928–31): 2 volumes, about 25,000 books printed 1474–1931.
+  - Second edition (1951–56): 4 volumes, to 1950, about 50,000 books.
+  - Continuation: *Beit Eked Sefarim HeChadash*, covering 1950–1973, edited by M. Moriah.
+- **Vinograd**, *Otzar HaSefer HaIvri* (Jerusalem 1993–95, 2 vols). Covers books printed 1469–1863 [v] (same HW article). Its computerized successor lists more than 100,000 old Hebrew books up to 1948 [v] ([otzarhasefer.com](https://otzarhasefer.com/)).
+- ***Bibliography of the Hebrew Book 1470–1960*** (Institute for Hebrew Bibliography, at the NLI).
+  - Size: the NLI gives 115,000 records and more than 15,000 biographies. Hamichlol gives more than 141,000 records (2019) and coverage of about 90% of Hebrew printed books.
+  - Each book was catalogued from the copy itself, recording approbations, introductions and all contributors.
+  - It has been free online since the NLI bought the rights in 2011. The NLI catalogue holds about 50,000 links to it.
+  - [v] ([NLI Bibliographic Databases](https://www.nli.org.il/en/research-and-teach/catalogs/bibliographic-databases); [Hamichlol](https://www.hamichlol.org.il/%D7%9E%D7%A4%D7%A2%D7%9C_%D7%94%D7%91%D7%99%D7%91%D7%9C%D7%99%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94_%D7%94%D7%A2%D7%91%D7%A8%D7%99%D7%AA); access: `https://uli.nli.org.il/discovery/search?vid=972NNL_ULI_C:BHB`)
+- ***Shem HaGedolim*** (the Chida) [v] ([HW](https://he.wikipedia.org/wiki/%D7%A9%D7%9D_%D7%94%D7%92%D7%93%D7%95%D7%9C%D7%99%D7%9D)).
+  - Part 1 covers authors (Livorno 1774) and Part 2 covers books (Livorno 1786). Supplements followed, including *Va'ad LaChachamim* (1796).
+  - It names about 2,200 rabbis and records manuscripts the Chida saw while travelling as an emissary.
+  - An expanded "*Shem HaGedolim HaShalem*" appeared in Podgórze, 1905–1930.
+- **Steinberg**, *Encyclopedia Hilkhatit Refu'it*.
+  - First edition: 6 volumes, 1988–1998 (Schlesinger Institute). Second edition: 7 volumes, 2006.
+  - It is modelled on the Encyclopedia Talmudit and summarizes medical halakha from the Bible to contemporary poskim.
+  - English translation by Fred Rosner: 3 volumes, 2003. Follow-up work: *HaRefuah KeHalacha*, 6 volumes, 2017.
+  - [v] ([HW](https://he.wikipedia.org/wiki/%D7%90%D7%A0%D7%A6%D7%99%D7%A7%D7%9C%D7%95%D7%A4%D7%93%D7%99%D7%94_%D7%94%D7%9C%D7%9B%D7%AA%D7%99%D7%AA_%D7%A8%D7%A4%D7%95%D7%90%D7%99%D7%AA); [Yad HaRav Herzog](https://www.yadharavherzog.net/steinberg))
+- ***Yalkut Yosef* as a route into R. Ovadia's responsa** [v] ([HW, ילקוט יוסף](https://he.wikipedia.org/wiki/%D7%99%D7%9C%D7%A7%D7%95%D7%98_%D7%99%D7%95%D7%A1%D7%A3)).
+  - The series began as a summary of R. Ovadia's rulings in *Yechaveh Da'at*, *Yabia Omer* and his other works.
+  - Volume 1 (1971) summarized *Yabia Omer* and the journal *Kol Sinai*, and added manuscript responsa by R. Ovadia.
+  - In the later volumes R. Yitzchak Yosef rules on his own, following his father's method.
+  - For more on the code itself, see `halakha_codes_shulchan_arukh_onward.md`.
+- ***Yad Moshe*** (Daniel Eidensohn; Brooklyn 1987; later expanded Hebrew and English editions). A topic index to *Igrot Moshe* [v] ([Hollander Books](https://www.hollanderbooks.com/pages/books/82596/daniel-eidensohn/yad-moshe-index-to-the-igros-moshe-of-rav-moshe-feinstein-ztl); [Mysefer](https://mysefer.com/products/yad_moshe__index_to_igros_moshe)).
+- **Covered elsewhere.**
+  - `halakha_codes_shulchan_arukh_onward.md`: Encyclopedia Talmudit, *Nishmat Avraham*, *Piskei Teshuvot*, and *Otzar HaPoskim* with its "Otzrot HaShut" database (about 500,000 entries from about 4,000 responsa books).
+  - `responsa_genre_geonim_rishonim.md`: Boaz Cohen, Glick, the Hebrew University indexes, *Sdei Chemed*, *Pitchei Teshuvah*.
+  - §5 above: RAMBI, RAMBISH, Kotar, Asif, the *Tel Talpiot* index.
+
+### Inferences
+- **Bibliographies.** Use them to establish that a responsa book exists, and its edition, date and approbations. This supports exact citation and helps detect forgeries or misattribution. The *Bibliography of the Hebrew Book* is the free authoritative tool up to 1960; for later books use the NLI catalogue.
+- **Encyclopedias are maps, not rulings.** Check and cite the responsum they point to.
+  - The Encyclopedia Talmudit and Steinberg are neutral surveys.
+  - *Piskei Teshuvot* and *Yalkut Yosef* are digests with a school behind them.
+- ***Yalkut Yosef*.** It is the fastest index to "what R. Ovadia ruled". Keep his responsa separate from his son's later rulings.
+- **Precise lookup.** Use single-collection indexes (*Yad Moshe*) and journal indexes to find an exact *siman*.
+
+### Gaps
+- Not verified: Vinograd's arrangement and title count; whether the *Bibliography of the Hebrew Book* has an API (probably via the NLI APIs in `digital_corpora_and_ai.md`); any index to *Yabia Omer*; online access to Steinberg (reportedly on the Techumin CD, per HW מאגר תורני).
+
+---
