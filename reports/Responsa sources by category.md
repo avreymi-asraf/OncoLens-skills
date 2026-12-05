@@ -368,7 +368,7 @@ Rulings, enactments, decisions, policies and proclamations issued by bodies rath
 
 **Weight:** The only Jewish courts whose rulings have the force of state law, for Jews in Israel. A ruling of the Great Rabbinical Court outranks a regional one.
 
-**Examples:** Piskei Din Rabbaniyim (PD"R, the official printed series, 1954 to the early 2000s; 22 volumes); the gov.il rulings database (selected current rulings, parties' names removed); Shurat HaDin (17 volumes of essays and rulings by serving dayanim); the yearly Kenes HaDayanim volumes; HaDin VeHaDayan (summaries of family rulings, since 2003).
+**Examples:** Piskei Din Rabbaniyim (PD"R, the official printed series, 1954 to the early 2000s; 22 or 23 volumes, as sources differ); the gov.il rulings database (selected current rulings, parties' names removed); Shurat HaDin (17 volumes of essays and rulings by serving dayanim); the yearly Kenes HaDayanim volumes; HaDin VeHaDayan (summaries of family rulings, since 2003).
 
 **Where to find it:** gov.il (free; the PD"R volumes and current rulings); the "Piskei Din Rabbaniyim" section of Bar-Ilan; Giluy Naot (free aggregator of Israeli case law; allows reuse, including commercial; offers an MCP connector).
 
@@ -474,7 +474,7 @@ Rulings, enactments, decisions, policies and proclamations issued by bodies rath
 
 #### B5.2. Medicine, fertility and family purity (רפואה, פוריות וטהרת המשפחה)
 
-**Examples:** Schlesinger Institute at Shaare Zedek (Assia; Encyclopedia Hilkhatit Refu'it); PUAH (beit hora'ah for fertility and niddah; supervision in IVF laboratories; Shu"t PUAH); Nishmat Yoatzot Halacha (200 certified women advisers; answers reviewed by a supervising rabbi); Halachic Organ Donor Society (lists rabbis on each side of the brain-death debate; not a ruling body).
+**Examples:** Schlesinger Institute at Shaare Zedek (Assia; Encyclopedia Hilkhatit Refu'it); PUAH (beit hora'ah for fertility and niddah; supervision in IVF laboratories; Shu"t PUAH); Nishmat Yoatzot Halacha (200 certified women advisers; answers reviewed by a supervising rabbi); Halachic Organ Donor Society (now part of Ematai; lists rabbis on each side of the brain-death debate; not a ruling body).
 
 #### B5.3. Agriculture and the Land of Israel (חקלאות ומצוות התלויות בארץ)
 
