@@ -300,7 +300,7 @@ Authority is community-specific. Chabad studies the Tanya and the Rebbe's corpus
 - **Breslov:** a daily page of Likutei Moharan since 1997. — [Hebrew Wikipedia](https://he.wikipedia.org/wiki/ליקוטי_מוהר%22ן)
 - **Galician Hasidim:** No'am Elimelekh weekly on Shabbat. — [Hebrew Wikipedia](https://he.wikipedia.org/wiki/נועם_אלימלך)
 - **Novardok:** Madregat HaAdam booklets studied month by month. — [Hebrew Wikipedia](https://he.wikipedia.org/wiki/מדרגת_האדם)
-- **Lithuanian yeshivot:** fixed mussar periods, Mesillat Yesharim and a mashgiach. R. Dessler became mashgiach of Ponevezh in 1947. — [Wikipedia: Musar movement](https://en.wikipedia.org/wiki/Musrim); [Wikipedia: Mashgiach ruchani](https://en.wikipedia.org/wiki/Mashgiach_ruchani); [VIN News (Jan 2026)](https://vinnews.com/2026/01/13/the-mashgiach-who-transformed-mussar-remembering-rav-eliyahu-eliezer-dessler-ztl-on-his-yahrtzeit-24-teves/)
+- **Lithuanian yeshivot:** fixed mussar periods, Mesillat Yesharim and a mashgiach. R. Dessler became mashgiach of Ponevezh in 1947. — [Wikipedia: Musrim](https://en.wikipedia.org/wiki/Musrim); [Wikipedia: Mashgiach ruchani](https://en.wikipedia.org/wiki/Mashgiach_ruchani); [VIN News (Jan 2026)](https://vinnews.com/2026/01/13/the-mashgiach-who-transformed-mussar-remembering-rav-eliyahu-eliezer-dessler-ztl-on-his-yahrtzeit-24-teves/)
 - **Hasidic and Lithuanian yeshivot generally:** Chovat HaTalmidim as a standard textbook. — [Sefaria](https://www.sefaria.org/api/v2/raw/index/Chovat_HaTalmidim)
 - **Religious Zionist yeshivot:** Kuzari, Mesillat Yesharim, Maharal, Hasidut and Rav Kook. — [Har Bracha](https://en.yhb.org.il/about-the-yeshiva/)
 - **State-religious schools:** Mekor Chaim for halakha. — [Hebrew Wikipedia](https://he.wikipedia.org/wiki/חיים_דוד_הלוי)
@@ -461,7 +461,7 @@ Authority is community-specific. Chabad studies the Tanya and the Rebbe's corpus
 ## Which commonly quoted modern thinkers fall outside or at the margins of Orthodoxy?
 
 ### Takeaway
-Four widely quoted thinkers should always be flagged. Heschel taught at the Jewish Theological Seminary. Buber, who "broke with Jewish custom", and Rosenzweig were liberal German-Jewish philosophers. Leibowitz was a practising Orthodox Jew, but his theology and politics were radical and controversial. A second group is Orthodox but contested, and here "margin" depends on who is speaking:
+Four widely quoted thinkers should always be flagged. Heschel taught at the Jewish Theological Seminary. Buber "broke with Jewish custom", and Rosenzweig is described simply as a "German theologian, philosopher, and translator"; both are treated here as outside Orthodoxy. Leibowitz was a practising Orthodox Jew, but his theology and politics were radical and controversial. A second group is Orthodox but contested, and here "margin" depends on who is speaking:
 - Rav Kook's Orot is shunned in many Haredi yeshivot.
 - Sacks was not recognised by the Haredi UOHC.
 - Slifkin's books were banned by Haredi gedolim.
@@ -486,7 +486,7 @@ Four widely quoted thinkers should always be flagged. Heschel taught at the Jewi
 | Yeshayahu Leibowitz | 29 Jan 1903 – 18 Aug 1994; deceased | Described as an "Israeli Orthodox Jewish public intellectual and polymath": professor of biochemistry, organic chemistry and neurophysiology at the Hebrew University, and an editor of the Encyclopaedia Hebraica. Controversial for the "Judeo-Nazi" remark and for advocating separation of religion and state. Sefaria hosts *Talks of Yeshayahu Leibowitz on the Parasha* (Hebrew, 2000; license unknown). | [Wikipedia: Leibowitz](https://en.wikipedia.org/wiki/Yeshayahu_Leibowitz); [Sefaria versions](https://www.sefaria.org/api/texts/versions/Talks_of_Yeshayahu_Leibowitz_on_the_Parasha) |
 | David Hartman | 11 Sep 1931 – 10 Feb 2013; deceased | "American-Israeli leader and philosopher of contemporary Judaism"; founder of the Shalom Hartman Institute. Zvi Zohar's critique of recent Sephardi rulings is published by the Institute. | [Wikipedia: Hartman](https://en.wikipedia.org/wiki/David_Hartman_(rabbi)); [Hartman Institute](https://www.hartman.org.il/sephardic-halachic-rulings-from-moderation-and-inclusion-to-extremism-and-separatism/) |
 | Irving (Yitz) Greenberg | b. 16 May 1933; living | "Promoter of Christian–Jewish reconciliation". Sefaria credits him, with R. Justin Pines, for an English translation of *Or Yisrael* (Koren, 2020; CC-BY-NC). | [Wikipedia: Greenberg](https://en.wikipedia.org/wiki/Irving_Greenberg); [Sefaria versions: Ohr Yisrael](https://www.sefaria.org/api/texts/versions/Ohr_Yisrael) |
-| Natan Slifkin | b. 25 Jun 1975; living | Three books banned by Haredi gedolim in 2004–05 (see B5 under key question 2). Now publishes with Yashar Books; directs the Biblical Museum of Natural History, Beit Shemesh. | [Wikipedia](https://en.wikipedia.org/wiki/Natan_Slifkin); [Hebrew Wikipedia](https://he.wikipedia.org/wiki/נתן_סליפקין) |
+| Natan Slifkin | b. 25 Jun 1975; living | Three books banned by Haredi gedolim in 2004–05 (see B5 under key question 2). Yashar Books took over distribution of his books after Targum Press withdrew; directs the Biblical Museum of Natural History, Beit Shemesh. | [Wikipedia](https://en.wikipedia.org/wiki/Natan_Slifkin); [Hebrew Wikipedia](https://he.wikipedia.org/wiki/נתן_סליפקין) |
 | R. Shagar (Shimon Gershon Rosenberg) | 1949–2007; deceased | Religious postmodernist and neo-Hasidic thinker | [Wikipedia](https://en.wikipedia.org/wiki/Shimon_Gershon_Rosenberg) |
 | Chabad messianism | — | David Berger argues that messianism about the Rebbe breaches Orthodox boundaries, and urged that messianists not be treated as normal partners (e.g., no shared minyan). Rebutted by Chaim Rapoport; Berger in turn criticised in *First Things* by David Singer. | [Wikipedia (book)](https://en.wikipedia.org/wiki/The_Rebbe,_the_Messiah,_and_the_Scandal_of_Orthodox_Indifference); [First Things](https://firstthings.com/the-rebbe-the-messiah-and-the-heresy-hunter/) |
 | R. Eliezer Berland | b. 26 Dec 1937; living | Breslov-affiliated; "convicted sex offender and fraudster" | [Wikipedia](https://en.wikipedia.org/wiki/Eliezer_Berland) |
@@ -499,7 +499,7 @@ Four widely quoted thinkers should always be flagged. Heschel taught at the Jewi
 | Chazon Ish, *Emunah u-Bitachon* §§28–29 | — | Criticism of the Mussar movement, omitted from official editions | [Hebrew Wikipedia](https://he.wikipedia.org/wiki/אמונה_וביטחון_(ספר)) |
 
 ### Inferences
-- **Margin is relative to the community.** Kook is canonical for Religious Zionists and suspect in many Haredi yeshivot. Sacks was the central figure of UK centrist Orthodoxy yet was not recognised by the UOHC. Slifkin was banned by Haredi gedolim but defended by R. Aryeh Carmell and published with a foreword by R. Weinreb, then OU executive vice-president. When the skill cites a contested figure, it should name the community that accepts or rejects him rather than call him simply "Orthodox" or "non-Orthodox".
+- **Margin is relative to the community.** Kook is canonical for Religious Zionists and suspect in many Haredi yeshivot. Sacks was the central figure of UK centrist Orthodoxy yet was not recognised by the UOHC. Slifkin was banned by Haredi gedolim but defended by R. Aryeh Carmell and published with a foreword by R. Weinreb. When the skill cites a contested figure, it should name the community that accepts or rejects him rather than call him simply "Orthodox" or "non-Orthodox".
 - **Labels for the skill.**
   - Heschel, Buber and Rosenzweig: label as non-Orthodox.
   - Leibowitz: Orthodox in practice but theologically and politically heterodox.
@@ -514,6 +514,7 @@ Four widely quoted thinkers should always be flagged. Heschel taught at the Jewi
   - Levinas, Manitou's colleague in the Paris school.
   - Open Orthodoxy (Yeshivat Chovevei Torah, R. Avi Weiss, Maharat) and the controversy around it.
   - The Conservative and Reconstructionist thinkers who are often quoted, such as Mordecai Kaplan.
+- Buber and Rosenzweig are placed outside Orthodoxy following the assignment's framing. No source collected here states their denominational position.
 
 ## What translations and digital editions exist, and under what licensing constraints?
 
@@ -553,7 +554,7 @@ Post-war Haredi classics are not on Sefaria: Michtav MeEliyahu, Pachad Yitzchak,
 - **Breslov Research Institute (BRI)**
   - Founded in 1979 (Kramer).
   - Published Aryeh Kaplan's translations *Rabbi Nachman's Wisdom* (1973) and *Rabbi Nachman's Stories* (1983).
-  - Translated Likutey Moharan in 15 volumes, 1984–2012 (Moshe Mykoff; Chaim Kramer and others).
+  - Translated Likutey Moharan in 15 volumes, 1984–2012 (Mykoff and Bergman).
   
   Sources: [Wikipedia: BRI](https://en.wikipedia.org/wiki/Breslov_Research_Institute); [BRI: Likutey Moharan vol. 1](https://books.breslov.org/product/likutey-moharan-volume-1/)
 - **ravkooktorah.org** publishes Chanan Morrison's free English adaptations of Rav Kook, also issued as books (*Gold / Silver / Sapphire from the Land of Israel*). — [ravkooktorah.org: About](https://ravkooktorah.org/about/); [ravkooktorah.org: books](https://ravkooktorah.org/mybooks/)
@@ -632,7 +633,7 @@ Post-war Haredi classics are not on Sefaria: Michtav MeEliyahu, Pachad Yitzchak,
 | Michtav MeEliyahu | Translated into English, and parts into French. The common English title *Strive for Truth!* is **not verified**. | [Hebrew Wikipedia](https://he.wikipedia.org/wiki/מכתב_מאליהו) |
 | Horeb | Dayan I. Grunfeld, vol. 1 (Soncino, 1962) | [Stevens PDF](https://web.stevens.edu/golem/llevine/rsrh/horebaphilosophy027897mbp.pdf); [NLI record](https://www.nli.org.il/en/books/NNL_ALEPH990013492720205171/NLI) |
 | Nineteen Letters | Drachman (1899); Breuer ed. (Feldheim 1960); new translation by Elias (Feldheim 1995) | [Shema Yisrael review](https://shemayisrael.com/publicat/hazon/ninteen.htm); [Sefaria versions](https://www.sefaria.org/api/texts/versions/Nineteen_Letters) |
-| Rav Kook | Bokser (Paulist Press 1978, incl. *Lights of Penitence*; reissued as *The Essential Writings*, Ben Yehuda Press 2006); Bezalel Naor, *Orot* (early 1990s; Maggid bilingual 2022, based on the 1920 ed.); Mike Feuer (on Sefaria, 2019); Chanan Morrison adaptations | [Ben Yehuda Press](https://www.benyehudapress.com/books/the-essential-writings-of-abraham-isaac-kook/); [Koren: Orot bilingual](https://korenpub.com/products/orot-bilingual); [Jewish Link review](https://jewishlink.news/savoring-a-new-translation-of-orot-by-rav-kook/); [ravkooktorah.org](https://ravkooktorah.org/mybooks/) |
+| Rav Kook | Bokser (Paulist Press 1978, incl. *Lights of Penitence*); Bokser, *The Essential Writings of Abraham Isaac Kook* (Ben Yehuda Press 2006); Bezalel Naor, *Orot* (early 1990s; Maggid bilingual 2022, based on the 1920 ed.); Mike Feuer (on Sefaria, 2019); Chanan Morrison adaptations | [Ben Yehuda Press](https://www.benyehudapress.com/books/the-essential-writings-of-abraham-isaac-kook/); [Koren: Orot bilingual](https://korenpub.com/products/orot-bilingual); [Jewish Link review](https://jewishlink.news/savoring-a-new-translation-of-orot-by-rav-kook/); [ravkooktorah.org](https://ravkooktorah.org/mybooks/) |
 | Soloveitchik | *Halakhic Man* (L. Kaplan, JPS 1983); *The Lonely Man of Faith* (Tradition 1965; Doubleday 1992; Koren 2011); *Kol Dodi Dofek* (D. Z. Gordon, YU/Ktav 2006); *And From There You Shall Seek* (N. Goldblum, Ktav 2008); *On Repentance* (Peli; Aronson; Maggid 2017); MeOtzar HaRav volumes (Ktav 2004–05) | [Wikipedia](https://en.wikipedia.org/wiki/Joseph_B._Soloveitchik); [On Repentance extract (PDF)](https://cdn.shopify.com/s/files/1/0229/0080/1614/files/on_repentance_extracts.pdf?13564) |
 | Lichtenstein | *By His Light*; *Leaves of Faith* 1–2; *Varieties of Jewish Experience*; *Return and Renewal* (Maggid) | [Wikipedia](https://en.wikipedia.org/wiki/Aharon_Lichtenstein) |
 | Benamozegh | *Israel and Humanity* (English, 1995) | [Wikipedia](https://en.wikipedia.org/wiki/Elijah_Benamozegh) |
