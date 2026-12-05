@@ -165,10 +165,11 @@ Each work has its own internal division, and citations follow it: ma'amar:sectio
   - Source: [R. Asher Weiss PDF](https://rabbinicalalliance.org/wp-content/uploads/2023/05/Rav-Asher-Weiss-Behar-Bechukosai-5783.pdf).
 
 ### Inferences
-- **Citation normalization for the skill.** It needs a per-work citation grammar: Kuzari ma'amar:siman; Guide part:chapter; Chovot gate:chapter; Ikkarim ma'amar:chapter; Or Hashem ma'amar:kelal:chapter; Milchamot treatise:chapter; Akeidah gate (sha'ar); Sha'arei Teshuvah gate:siman; Mesillat Yesharim chapter; Zohar volume:folio (Mantua) or parasha; Tikkunei Zohar daf; Etz Chaim and Pardes sha'ar:perek; Yalkut remez; Midrash Rabbah parashah:siman. It also needs a translator from these grammars to Sefaria's node names, e.g. "Guide III:17" → "Guide for the Perplexed, Part 3 17" (resolution tests above).
+- **Citation normalization for the skill.** It needs a per-work citation grammar: Kuzari ma'amar:siman; Guide part:chapter; Chovot gate:chapter; Ikkarim ma'amar:chapter; Or Hashem ma'amar:kelal:chapter; Milchamot treatise:chapter; Akeidah gate (sha'ar); Sha'arei Teshuvah gate:siman; Mesillat Yesharim chapter; Zohar volume:folio (Mantua) or parasha:folio; Tikkunei Zohar daf (Ortakoy 1719 pagination); Etz Chaim and Pardes sha'ar:perek; Yalkut remez; Midrash Rabbah parashah:siman. It also needs a translator from these grammars to Sefaria's node names, e.g. "Guide III:17" → "Guide for the Perplexed, Part 3 17" (resolution tests above).
 - **Edition-dependent numbering is a recurring retrieval hazard.** It affects Sefer Chasidim (Bologna vs. Parma), Sefer HaChinukh (Rambam order vs. parasha order), Tanchuma (printed vs. Buber), ARN (A vs. B), Sefer Yetzirah (short/long/Saadia/Gra) and Menorat HaMaor (Aboab vs. Al-Nakawa). The skill should carry an edition field with every citation.
 - **Authority ranking.** Tanakh and Chazal (Talmud aggadah, midrash) rank above Rishonim, and Rishonim above Acharonim. But for questions of *belief*, the most-cited "canonical" formulations are Rambam (Principles, Hilkhot Yesodei HaTorah/Teshuvah), Kuzari, Chovot HaLevavot, Ramban, Maharal and Ramchal, and Kabbalistic sources carry community-dependent weight.
 - **Kabbalistic sources in halakha.** Their weight should be modeled with the Knesset HaGedolah / Mishnah Berurah 25:42 rule set rather than treated as binding or as irrelevant.
+- **Name collisions need an alias table.** A query for "Rashash" should resolve to Sharabi in a Kabbalah context but to Strashun on Sefaria's Talmud shelf. "Torat Hashem Temimah" is not "Torah Temimah", "Menorat HaMaor" has two authors, and "Sefer HaYashar" names two different works. Sefaria also files some thought works under other shelves: Derekh Chayyim under Mishnah, Sefer HaChinukh under Halakhah, Sefer Chasidim under Halakhah, and Reishit Chokhmah and Da'at Tevunot under Kabbalah.
 
 ### Gaps
 - **Not verified in this session:**
@@ -179,8 +180,10 @@ Each work has its own internal division, and citations follow it: ma'amar:sectio
   - The authorship and attribution of the ethical Sefer HaYashar (sometimes linked to Rabbeinu Tam).
   - Doubts about whether Ramban wrote Iggeret HaRamban.
   - The date of the Arabic original of Ma'amar Techiyat HaMetim (commonly 1191).
+  - The first printing of Sharabi's *Nahar Shalom*. A Salonika 1806 date appeared in my earlier notes, but none of the pages re-checked (Wikipedia, Chabad, Beit El) confirms it, so it is dropped.
 - **Not researched:** R. Moshe Taku's *Ketav Tamim* (an Ashkenazi defense of anthropomorphic readings against Saadia and Rambam). Treat any claims about it as unverified.
-- **Ibn Daud date conflict:** Wikipedia's "published in 1168" for the Exalted Faith conflicts with the c. 1160 often cited; I found no second source.
+- **Ibn Daud date conflict:** Wikipedia's "published in 1168" for the Exalted Faith conflicts with the c. 1160 often cited; I found no second source. The same article's infobox gives his birthplace as Toledo, while its text says Córdoba.
+- **Zohar citation convention:** the Wikipedia paragraph describing it (Mantua for the Zohar, Ortakoy 1719 for Tikkunei Zohar) is tagged "citation needed". It matches Sefaria's Mantua-based "Daf" structure for the Zohar, but I found no independent bibliographic source for the Ortakoy claim.
 - **Sefaria metadata cautions:** Sefaria's composition-date fields are sometimes coarse or questionable (e.g., Yalkut Shimoni is given as "1100"), so they should not be used as authoritative dates. Sefaria's "Daf" alt-structure for the Zohar resolved only with a segment number ("Zohar 1:15a:1"). Whether "Zohar 1:15a" works on other endpoints (e.g., the linker) was not tested.
 
 ## Which hold authority or central curricular status in today's traditional communities (Lithuanian yeshivot, Chassidic, Sephardi, Religious Zionist), and where do they disagree doctrinally?
@@ -200,7 +203,7 @@ The main doctrinal fault lines are:
 #### Standing by community
 - **Lithuanian / Haredi yeshiva world:**
   - Mesillat Yesharim is "widely learned in virtually every yeshiva since formal study of musar texts was introduced to the yeshiva curriculum by the Musar movement" — [Wikipedia, Mesillat Yesharim](https://en.wikipedia.org/wiki/Mesillat_Yesharim). Salanter placed it at the centre of the Musar curriculum in major Eastern European yeshivot, and the Vilna Gaon reportedly praised it highly — [Wikipedia, Ramchal](https://en.wikipedia.org/wiki/Moshe_Chaim_Luzzatto).
-  - Salanter had Mesillat Yesharim, Ibn Gabirol's Tikkun Middot HaNefesh and Cheshbon HaNefesh republished in Vilna (per search-result excerpt) — [Wikipedia, Musar literature](https://en.wikipedia.org/wiki/Musar_literature).
+  - The 19th-century Musar movement "established musar learning as a regular part of the curriculum in the Lithuanian Yeshiva world". The same article calls Mesillat Yesharim "perhaps the most important work of Musar literature of the post-medieval period" — [Wikipedia, Musar literature](https://en.wikipedia.org/wiki/Musar_literature).
   - Derekh Hashem later "became an authoritative guide to Jewish theology" — [Wikipedia, Ramchal](https://en.wikipedia.org/wiki/Moshe_Chaim_Luzzatto).
   - Rabbeinu Yonah's works remain "still popular among Orthodox Jewish scholars" — [Wikipedia, Jonah Gerondi](https://en.wikipedia.org/wiki/Jonah_Gerondi).
   - Haredi yeshivot rarely study the Guide; some Zionist yeshiva rabbis recommend it only after a certain age or level — [he.wiki, Moreh](https://he.wikipedia.org/wiki/מורה_הנבוכים).
@@ -211,14 +214,19 @@ The main doctrinal fault lines are:
 - **Sephardi / Mizrahi:**
   - Beit Yosef and Shulchan Arukh OC 31:2 follow the Zohar where the Talmud is silent (no tefillin on Chol HaMoed), and Sephardi custom changed accordingly — [R. Asher Weiss PDF](https://rabbinicalalliance.org/wp-content/uploads/2023/05/Rav-Asher-Weiss-Behar-Bechukosai-5783.pdf).
   - Sephardi kabbalists still use the *Shemonah She'arim* recension of Vital — [Wikipedia, Vital](https://en.wikipedia.org/wiki/Chaim_Vital).
-  - The Rashash's siddur is "the main siddur used today by Kabbalists"; Beit El is now led by R. Yisrael Avi'hai (per search-result excerpt) — [Wikipedia, Sharabi](https://en.wikipedia.org/wiki/Shalom_Sharabi).
+  - The Rashash's siddur is "the main siddur used today by Kabbalists for prayer, meditation and Yeshiva study" — [Wikipedia, Sharabi](https://en.wikipedia.org/wiki/Shalom_Sharabi). Chabad calls him "the father of all contemporary Sephardic kabbalists" — [Chabad](https://www.chabad.org/kabbalah/article_cdo/aid/2444216/jewish/Rabbi-Shalom-Sharabi-The-Rashash.htm). The Beit El yeshiva's infobox lists R. Yisrael Avi'hai as rosh yeshiva — [Wikipedia, Beit El](https://en.wikipedia.org/wiki/Beit_El_Kabbalist_yeshiva).
   - Ein Yaakov is studied in daily synagogue classes, "especially treasured by laborers" — [Wikipedia, Ein Yaakov](https://en.wikipedia.org/wiki/Ein_Yaakov).
   - Aboab's Menorat HaMaor "contributed probably more than any other medieval book to the popularization of rabbinical lore" — [Wikipedia, Aboab](https://en.wikipedia.org/wiki/Menorat_ha-Maor).
-  - Or HaChaim is Moroccan in origin (Salé/Meknes) — [Wikipedia, Ibn Attar](https://en.wikipedia.org/wiki/Chaim_ibn_Attar).
+  - Ibn Attar was born in Salé, and his family fled to Meknes when he was nine. Wikipedia calls him "arguably … one of the most prominent Rabbis of Morocco" — [Wikipedia, Ibn Attar](https://en.wikipedia.org/wiki/Chaim_ibn_Attar).
 - **Yemenite:**
   - Midrash HaGadol is a Yemenite compilation, "probably well known to the Yemenite Jews" before Europe discovered it — [Wikipedia, Midrash HaGadol](https://en.wikipedia.org/wiki/Midrash_HaGadol).
   - Kafih's Hebrew translation of the Guide relied mainly on Yemenite manuscripts — [he.wiki, Moreh](https://he.wikipedia.org/wiki/מורה_הנבוכים).
-  - R. Yihye Qafih (1849–1931) opposed the Zohar — [he.wiki, Zohar](https://he.wikipedia.org/wiki/ספר_הזוהר).
+  - The Dor De'ah movement of R. Yihye Qafih (1849–1931) "firmly rejected Kabbalah" (דחתה בתוקף את הקבלה) — [he.wiki, Zohar](https://he.wikipedia.org/wiki/ספר_הזוהר).
+- **The Zohar's authorship as a live question in Orthodox circles** (Wikipedia's "Modern religious views" section; each claim carries its own footnote there):
+  - Treated it as authentic: Yechiel Michel Epstein, Yisrael Meir Kagan, Menachem Mendel Kasher, Aryeh Kaplan and Chaim Kanievsky. Moshe Feinstein wrote in 1953 that "the Zohar and Tikkunim are the words of the Tannaim".
+  - Did not, or allowed otherwise: Eliyahu Dessler accepted the possibility of 13th-century composition. Gedaliah Nadel held it acceptable to believe it is not genuine. Joseph B. Soloveitchik "apparently dismissed" its antiquity. Meir Mazuz accepts Emden's arguments.
+  - Ovadia Yosef held that Orthodox Jews should accept its antiquity in practice, on medieval precedent, "but agreed that rejecting it is rational and religiously valid".
+  - Source: [Wikipedia, Zohar](https://en.wikipedia.org/wiki/Zohar).
 - **Religious Zionist:**
   - Rav Kook taught the Kuzari at Merkaz HaRav, and his son R. Tzvi Yehuda valued it highly. Their students established regular, systematic Kuzari study in Religious Zionist yeshivot — [he.wiki, Kuzari](https://he.wikipedia.org/wiki/ספר_הכוזרי).
   - A yeshiva.org.il essay reports that the first texts studied systematically in such yeshivot are the Kuzari and Mesillat Yesharim. A proposed curriculum lists the Kuzari, Emunot ve-De'ot, Chovot HaLevavot, Ikkarim and the Guide (per search-result summary; not fetched directly) — [yeshiva.org.il 47462](https://www.yeshiva.org.il/midrash/47462), [yeshiva.org.il 31564](https://www.yeshiva.org.il/midrash/31564).
