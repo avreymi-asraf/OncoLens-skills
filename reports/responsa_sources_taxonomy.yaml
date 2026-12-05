@@ -1,0 +1,1342 @@
+meta:
+  title: 'Responsa sources by category: a hierarchical map'
+  subtitle: >-
+    The kinds of sources that She'elot u-Teshuvot (שו"ת) and other written
+    halakhic answers come from, arranged as a tree for the Jewish-sources
+    skill. As of 5 December 2026.
+  intro:
+    - >-
+      This map arranges the kinds of sources that responsa and other
+      written halakhic answers come from, as a tree of categories. For each kind it
+      says what it is, how much weight it carries and for whom, where it can
+      be found, and what to watch for. The examples illustrate a category;
+      they are not a list of every book in it.
+    - >-
+      The tree has five parts. Parts A and B are divided by who answers:
+      individual authorities, and courts, rabbinates and other bodies. Part C
+      covers the channels that carry their answers, from manuscripts and
+      journals to radio, websites, text messages and chatbots. Part D is
+      responsa from outside Orthodox
+      halakha, which must be labelled and kept apart. Part E is the finding
+      aids and databases used to locate all of these. Each source sits where
+      its form and first publication put it; its era, community, form,
+      respondent, topic, language, status and access rights are recorded
+      as tags, listed at the end.
+    - >-
+      The same tree is in `responsa_sources_taxonomy.yaml`, in a form the
+      skill can load for retrieval and labelling.
+  tiers_intro: >-
+    Authority in responsa comes from reception, not form, and always depends
+    on the asker's community and on their own rabbi (mara de-atra). Within
+    that frame the categories fall into four levels, plus side tracks that
+    must always be labelled.
+  tiers_outro: >-
+    The levels follow the rabbinic consensus recorded in the earlier report:
+    an AI answer is not psak. The skill should present sources and their
+    standing, and refer practical questions to a qualified rabbi.
+  facets_intro: >-
+    Tags record what the tree does not. Every source in the skill's index
+    should carry them, so that answers can be filtered by the asker's
+    community and checked for reuse rights.
+  method:
+    - >-
+      Built on 5 December 2026 from the nine research notes behind the
+      earlier report (`research_notes/Halakha Hashkafa and responsa
+      literature/`), plus two targeted research passes, one on institutional
+      sources and one on other forms, channels and finding aids
+      (`research_notes/Responsa sources by category/`). The notes give the
+      citation for each fact.
+    - >-
+      Counts and sizes are as the sources named in the notes report them,
+      and they often conflict; the tree gives the safest figure. Sites whose
+      terms forbid automated access (HebrewBooks, Otzar HaChochma, Kipa,
+      Al-HaTorah, Mechon Mamre, Otzaria) were described from their own terms
+      and from secondary sources, not harvested. Gaps that the notes record,
+      such as the pinkasim of single communities and most diaspora batei
+      hora'ah, are flagged where they matter.
+tiers:
+  - level: 1. Canonical
+    categories: >-
+      Core works of A1 that the codes adopted (e.g. Rashba, Rosh, Rivash,
+      Terumat HaDeshen, Noda BiYehuda, Chatam Sofer) and the modern
+      collections cited across communities (A1.5); the same authors'
+      responsa preserved in other works (A3) or newly published from
+      manuscript (C1)
+    use: >-
+      Cite as primary authority, together with the ruling's standing in the
+      asker's community
+  - level: 2. Communal and institutional
+    categories: >-
+      A community's "home" authorities (A1); letters of major authorities
+      (A2); rabbinical-court rulings (B1); Chief Rabbinate and military
+      rabbinate decisions (B2, B3); resolutions of councils and rabbinic
+      associations (B4.1, B4.3); historical takkanot that custom or a code
+      adopted (B8); responsa by major authorities first printed in journals
+      (C2)
+    use: >-
+      Cite with attribution and scope, e.g. "binding on the parties" or
+      "policy for its members"
+  - level: 3. Supporting
+    categories: >-
+      Recorded oral rulings (A4); public proclamations (B4.2); institutes,
+      kashrut agencies and the printed rulings of batei hora'ah (B5, B6,
+      B7); other historical takkanot and council acts, as evidence of past
+      practice (B8); answers by named rabbis in columns and broadcasts, on Q&A sites
+      and by text message (C3, C4, C5)
+    use: >-
+      Cite as evidence of a view or of practice; name the recorder or the
+      site; give little weight as precedent
+  - level: 4. Pointers only
+    categories: >-
+      Community forums (C6); AI-generated answers (C7); unattributed
+      material
+    use: >-
+      Never cite as authority; use only as leads to check against real
+      sources
+  - level: Side tracks
+    categories: >-
+      Non-Orthodox responsa (D); answers from heaven and kabbalistic
+      responsa (A5.1, A5.2); forged or misattributed texts (A5.6); Purim
+      parodies (A5.7)
+    use: Always label; never blend into an Orthodox answer
+facets:
+  - tag: Era
+    values: >-
+      Geonim (to c. 1050); Rishonim (c. 1050–1500); early Acharonim
+      (c. 1500–1800); later Acharonim (c. 1800–1900); modern (1900 on);
+      contemporary (living author)
+  - tag: Community and rite
+    values: >-
+      Ashkenazi (Lithuanian, Hungarian, German); Chassidic (by court);
+      Sephardi (R. Ovadia Yosef's school, or the Kabbalistic school of the
+      Ben Ish Chai and Kaf HaChaim); Mizrahi (Iraqi, Syrian, Persian,
+      Moroccan, Tunisian and others); Yemenite (Baladi, Shami); Italian;
+      Religious Zionist; Modern Orthodox; Haredi; Chabad; non-Orthodox
+  - tag: Form
+    values: >-
+      formal responsum; letter; recorded oral ruling; court ruling;
+      rabbinate or council decision; takkanah or ban; proclamation; policy
+      guide; journal
+      article; Q&A answer
+  - tag: Respondent
+    values: >-
+      individual rabbi; court or panel; institution following a named
+      posek; certified woman adviser (yo'etzet halacha); layperson or
+      anonymous user; AI system
+  - tag: Topic
+    values: >-
+      section of the Shulchan Arukh (Orach Chaim, Yoreh De'ah, Even HaEzer,
+      Choshen Mishpat) and modern domains: medicine, technology and Shabbat,
+      state and army, economics, agriculture and the Land of Israel,
+      personal status and conversion, belief (hashkafa)
+  - tag: Language
+    values: >-
+      Hebrew; Aramaic; Judeo-Arabic; Yiddish; Ladino; English; French; other
+  - tag: Status
+    values: >-
+      living author; posthumous edition; contested attribution; known
+      forgery; minority method; superseded edition; parody
+  - tag: Access
+    values: >-
+      open licence (CC BY-SA, CC0, public domain); free to read but no
+      reuse; subscription; print only; manuscript
+tree:
+  - id: A
+    name: Answers by individual authorities
+    he: 'תשובות של פוסקים יחידים'
+    what: >-
+      Answers written, or given orally, by a single decisor: the classic
+      responsa literature and its close relatives.
+    children:
+      - id: A1
+        name: Responsa books
+        he: 'ספרי שו"ת'
+        what: >-
+          A decisor's written answers to questions, collected by the author, his
+          students or later editors and printed as a book. Cited by collection,
+          part (חלק) and siman; from the 16th century usually arranged by the four
+          sections of the Tur and Shulchan Arukh. The corpus runs from the Geonim
+          to today and is on the order of hundreds of thousands of responsa in
+          several thousand books (Elon estimates about 300,000; Glick's
+          bibliography lists over 4,400 books or series).
+        weight: >-
+          The most authoritative kind of responsum, but the weight is earned by
+          reception rather than form: the respondent's stature, whether the codes
+          or later decisors adopted the ruling, whether the case was real or a
+          constructed question, and the asker's community. There is no settled
+          rule between a responsum and a code; Ashkenazi decisors lean toward a
+          responsum written for a real case, Sephardi decisors toward the code,
+          and many follow whichever of the two was written later.
+        access:
+          - typed text in the Bar-Ilan Responsa Project (subscription, no API)
+          - Sefaria (102 responsa titles, mostly before 1900; licence set per edition)
+          - Dicta Library (415 responsa books from OCR, CC BY-SA 4.0)
+          - Hebrew Wikisource (classic sets, CC BY-SA)
+          - scans on HebrewBooks (personal use only) and Otzar HaChochma (subscription)
+        cautions:
+          - Numbering differs between editions (the "parts" of the Rashba, the four editions of Maharam of Rothenburg), so cite the edition.
+          - Different authors share titles (Mayim Chayim; the Igrot Kodesh of several Chabad rebbes); identify a work by title and author together.
+          - Some volumes are posthumous or contested (Igrot Moshe vols. 8–9) and some works are forgeries (Besamim Rosh).
+        children:
+          - id: A1.1
+            name: Geonim
+            he: 'תשובות הגאונים'
+            span: c. 750–1050
+            what: >-
+              Answers from the heads of the Babylonian academies of Sura and
+              Pumbedita, sent mostly to North Africa (over half to Kairouan) and
+              Spain. Often anonymous and collegial, written in Aramaic, Hebrew or
+              Judeo-Arabic. Sherira and Hai Gaon wrote about half of what survives;
+              estimates of the surviving corpus run from 4,000 to 10,000 answers.
+            weight: >-
+              The Rishonim treated Geonic rulings as binding "almost like the
+              Talmud itself", especially in Spain and North Africa; Ri Migash
+              preferred ruling from them to ruling from one's own reading of the
+              Talmud. Attribution to a particular Gaon is often uncertain.
+            examples:
+              - Teshuvot HaGeonim (Harkavy, 1887, the first edition from the Cairo Genizah)
+              - Sha'arei Teshuvah (a Geonic collection, not the later digest of that name in E1)
+              - Teshuvot Ge'onei Mizrach u-Ma'arav
+              - Iggeret Rav Sherira Gaon (c. 987, itself a responsum)
+            access:
+              - Sefaria (several editions, mostly public domain)
+              - Bar-Ilan
+              - Otzar HaGeonim arranges them by Talmud page (see E3)
+            cautions:
+              - Collections printed before about 1850 come from edited, abridged and rearranged copies; editions based on the Genizah keep the original form.
+              - Many Geonic answers survive only as quotations inside works of the Rishonim (see A3).
+          - id: A1.2
+            name: Rishonim
+            he: 'תשובות הראשונים'
+            span: c. 1050–1500
+            what: >-
+              Responsa of the medieval authorities, longer and more centred on the
+              Talmud than the Geonic ones. They are the raw material of the Tur,
+              the Beit Yosef and the Rema.
+            weight: >-
+              Very high. The Beit Yosef relies heavily on the Rashba, Maharik,
+              Rivash and Tashbetz; the Rema's Darkhei Moshe relies on Ashkenazi
+              responsa, above all the Maharil's. Later authorities weighed Terumat
+              HaDeshen "like a responsum of the Rashba".
+            children:
+              - id: A1.2.1
+                name: Ashkenaz and northern France
+                he: 'אשכנז וצפון צרפת'
+                examples:
+                  - Rabbeinu Gershom
+                  - Rashi
+                  - Maharam of Rothenburg
+                  - Maharil
+                  - Terumat HaDeshen
+                  - Mahari Weil and Mahari Bruna
+                  - Maharik (an Ashkenazi authority in Italy)
+              - id: A1.2.2
+                name: Spain and Provence
+                he: 'ספרד ופרובנס'
+                examples:
+                  - Ri Migash
+                  - Rashba (thousands of responsa, in "parts" with confusing numbering)
+                  - Rosh (German-born, in Toledo; grouped by topic into kelalim)
+                  - Ritva
+                  - Ran
+                  - Rivash
+                cautions:
+                  - Little survives from Provence (a small collection of the Ra'avad).
+              - id: A1.2.3
+                name: North Africa and Egypt
+                he: 'צפון אפריקה ומצרים'
+                examples:
+                  - Rif
+                  - Rambam (short, decisive answers; for his letters see A2)
+                  - R. Avraham son of the Rambam
+                  - Tashbetz (Rashbatz)
+                  - Rashbash, whom R. Yosef Karo almost always followed
+          - id: A1.3
+            name: Early Acharonim
+            he: 'תשובות האחרונים המוקדמים'
+            span: c. 1500–1800
+            what: >-
+              After the Shulchan Arukh (1565), responsa apply, extend and contest
+              the code, usually arranged by its four sections. The centres move to
+              the Ottoman Empire and the Land of Israel, Poland-Lithuania and
+              Central Europe, with strong regional schools in Italy, North Africa
+              and Yemen.
+            weight: >-
+              A small core is cited across communities (Radbaz, Maharashdam, the
+              Mabit and Maharit, Avkat Rochel, Chavot Yair, Chakham Tzvi, She'elat
+              Ya'avetz, Noda BiYehuda). Others are authoritative mainly at home,
+              and within a community the home authority usually outranks an
+              outsider of greater general fame.
+            children:
+              - id: A1.3.1
+                name: Ottoman Empire, Land of Israel and Egypt
+                he: 'האימפריה העות''מאנית, ארץ ישראל ומצרים'
+                examples:
+                  - Radbaz (over 2,000 surviving responsa)
+                  - Mabit and his son Maharit
+                  - Maharashdam
+                  - Avkat Rochel (R. Yosef Karo's own responsa)
+                cautions:
+                  - Much of this school reached later decisors through digests such as Knesset HaGedolah and the Chida's Birkei Yosef (see E1).
+              - id: A1.3.2
+                name: Poland, Lithuania, Bohemia and Germany
+                he: 'פולין, ליטא, בוהמיה וגרמניה'
+                examples:
+                  - Rema
+                  - Maharshal
+                  - Bach
+                  - Chavot Yair
+                  - Chakham Tzvi
+                  - She'elat Ya'avetz
+                  - Noda BiYehuda
+              - id: A1.3.3
+                name: Italy
+                he: 'איטליה'
+                examples:
+                  - Maharam Padua
+                  - Devar Shmuel (R. Shmuel Aboab)
+                  - Shemesh Tzedakah (R. Shimshon Morpurgo)
+              - id: A1.3.4
+                name: North Africa and Yemen
+                he: 'צפון אפריקה ותימן'
+                examples:
+                  - Mishpat u-Tzedakah be-Ya'akov (R. Yaakov ibn Tzur, Fez)
+                  - Mishpatim Yesharim (R. Raphael Berdugo, Meknes)
+                  - Pe'ulat Tzaddik (Maharitz, R. Yichye Tzalach, followed in Yemen "as halakha given to Moses at Sinai")
+          - id: A1.4
+            name: Later Acharonim
+            he: 'תשובות האחרונים המאוחרים'
+            span: c. 1800–1900
+            what: >-
+              The great Central and Eastern European respondents, the Chassidic
+              courts and the last generation of the old Sephardi and Mizrahi
+              centres. Questions about modern life (emancipation, religious
+              reform, new technology) appear.
+            weight: >-
+              The Chatam Sofer and R. Akiva Eiger are among the authorities that
+              Pitchei Teshuvah, the standard digest, cites most; the Chatam
+              Sofer was called "the last posek on whom one may rely".
+              Regional weighting applies: the Chatam Sofer's school for Hungarian
+              and Haredi Ashkenazim, the Ben Ish Chai for Iraqi and many Sephardi
+              Jews.
+            children:
+              - id: A1.4.1
+                name: Hungary and Germany
+                he: 'הונגריה וגרמניה'
+                examples:
+                  - Chatam Sofer
+                  - Ketav Sofer
+                  - Maharam Schick
+                  - R. Akiva Eiger
+                  - Binyan Tziyon
+              - id: A1.4.2
+                name: Galicia, Poland and the Chassidic courts
+                he: 'גליציה, פולין וחצרות החסידות'
+                examples:
+                  - Sho'el u-Meshiv
+                  - Divrei Chaim (Sanz)
+                  - Tzemach Tzedek (Chabad)
+                  - Avnei Nezer (Sochatchov)
+                  - Maharsham
+              - id: A1.4.3
+                name: Lithuania and Russia
+                he: 'ליטא ורוסיה'
+                examples:
+                  - Beit HaLevi
+                  - Meshiv Davar (the Netziv)
+                  - Be'er Yitzchak and Ein Yitzchak (R. Yitzchak Elchanan Spektor)
+              - id: A1.4.4
+                name: Sephardi and Mizrahi lands
+                he: 'ארצות ספרד והמזרח'
+                examples:
+                  - Rav Pe'alim (the Ben Ish Chai, Baghdad)
+                  - the responsa of R. Chaim Palachi (Izmir), asked from over a dozen countries
+                  - R. Abdallah Somech (Baghdad), asked from Iraq, India and Persia
+          - id: A1.5
+            name: Modern and contemporary
+            he: 'תשובות המאה העשרים ודורנו'
+            span: 1900 to today
+            what: >-
+              The largest and still growing layer, dealing with electricity and
+              technology, medicine, the State of Israel and its army, the
+              Holocaust and its agunot, and modern commerce.
+            weight: >-
+              A few collections are cited across communal lines: Igrot Moshe,
+              Yabia Omer and Yechaveh Da'at, Tzitz Eliezer, Minchat Yitzchak,
+              Shevet HaLevi, Minchat Shlomo and Achiezer. Beyond them each
+              community has its own "home" authorities, and the skill should
+              weight sources by the asker's community. Living authorities are
+              still publishing.
+            cautions:
+              - Most of this layer is under copyright and is not in Sefaria or the free libraries; Bar-Ilan and Otzar HaChochma hold much of it.
+            children:
+              - id: A1.5.1
+                name: Lithuanian and Haredi Ashkenazi
+                he: 'ליטאים וחרדים אשכנזים'
+                examples:
+                  - Achiezer (R. Chaim Ozer Grodzinski, Vilna, 1922–1939)
+                  - Igrot Moshe (R. Moshe Feinstein)
+                  - Minchat Shlomo (R. Shlomo Zalman Auerbach)
+                  - Shevet HaLevi (R. Shmuel Wosner)
+                  - Minchat Yitzchak (R. Yitzchak Yaakov Weiss)
+                  - Kovetz Teshuvot (R. Yosef Shalom Elyashiv)
+                  - Teshuvot VeHanhagot (R. Moshe Sternbuch)
+                  - Mishneh Halakhot (R. Menashe Klein)
+              - id: A1.5.2
+                name: Chassidic
+                he: 'חסידות'
+                examples:
+                  - Minchat Elazar (Munkacs)
+                  - Divrei Yoel (Satmar)
+                  - Divrei Yatziv (Sanz-Klausenburg)
+                  - the Lubavitcher Rebbe's Igrot Kodesh (letters, see A2)
+              - id: A1.5.3
+                name: Sephardi and Mizrahi
+                he: 'ספרדים ועדות המזרח'
+                examples:
+                  - Yabia Omer and Yechaveh Da'at (R. Ovadia Yosef)
+                  - Or LeTzion (R. Ben-Zion Abba Shaul)
+                  - Mishpetei Uziel (R. Ben-Zion Uziel)
+                  - Yaskil Avdi (R. Ovadia Hadaya)
+                  - Shemesh u-Magen (R. Shalom Messas)
+              - id: A1.5.4
+                name: Religious Zionist and the Chief Rabbinate
+                he: 'הציונות הדתית והרבנות הראשית'
+                examples:
+                  - Rav Kook's responsa (Da'at Kohen, Mishpat Kohen, Orach Mishpat, Ezrat Kohen)
+                  - Heikhal Yitzchak (R. Yitzchak HaLevi Herzog)
+                  - Tzitz Eliezer (R. Eliezer Waldenberg)
+                  - Amud HaYemini (R. Shaul Yisraeli)
+                  - Be-Ohalah shel Torah (R. Yaakov Ariel)
+              - id: A1.5.5
+                name: Western Europe, North America and Modern Orthodoxy
+                he: 'מערב אירופה, צפון אמריקה והאורתודוקסיה המודרנית'
+                examples:
+                  - Melamed LeHo'il (R. David Zvi Hoffmann, Berlin)
+                  - Seridei Eish (R. Yechiel Yaakov Weinberg)
+                  - Bnei Banim (R. Yehuda Herzl Henkin)
+                  - Igrot Moshe, written in New York (listed under A1.5.1)
+      - id: A2
+        name: Letters
+        he: 'אגרות'
+        what: >-
+          Collections of a rabbi's correspondence, usually published after his
+          death by family or editors. They mix halakhic rulings with guidance on
+          belief, education and communal policy, personal counsel and blessings.
+          The letter is the oldest vehicle of the responsum (Geonic responsa
+          were letters), but a letters collection differs from a formal one in
+          three ways: a letter often answers one person's circumstances, the
+          collection is selected and edited with names and details removed, and
+          much of it concerns belief rather than law. The title is no guide:
+          Igrot Moshe is a formal responsa set arranged by the Shulchan Arukh,
+          while the Rambam's halakhic answers (teshuvot) are customarily kept
+          apart from his letters on belief (iggerot).
+        weight: >-
+          A halakhic letter of a major authority carries his authority, less so
+          where it answers one person's situation, where editing removed the
+          facts of the case, or where it gives counsel rather than a ruling.
+          Letters are a main source for an authority's hashkafa.
+        examples:
+          - Iggerot HaRambam (Iggeret Teiman, Iggeret HaShmad, Ma'amar Techiyat HaMetim; critical edition by Yitzhak Shilat)
+          - Igrot Kodesh of the Lubavitcher Rebbe (Kehot, from 1987; 34 volumes, 13,024 letters from 1925–1979)
+          - Kovetz Igrot Chazon Ish (3 parts, 1955–1990)
+          - Iggerot HaRe'iyah (Rav Kook)
+          - R. Joseph B. Soloveitchik, Community, Covenant and Commitment (2005)
+        access:
+          - Iggerot HaRambam on Sefaria
+          - the Lubavitcher Rebbe's letters in a topic-indexed archive on Chabad.org
+          - most others in print, Otzar HaChochma or HebrewBooks
+        cautions:
+          - Label each letter's content as halakhic ruling, hashkafa, communal policy, personal counsel or blessing.
+          - Name the edition where parallel ones exist (Igrot Kodesh has Kehot's series and a separate continuation edited by R. Shalom Yaakov Chazan).
+          - Opening Igrot Kodesh at a random page to read an "answer", a practice that spread after 1994, is not a ruling and is contested within Chabad.
+      - id: A3
+        name: Responsa embedded in other works
+        he: 'תשובות המשובצות בספרים אחרים'
+        what: >-
+          Responsa that never appeared as a book of their own but sit inside a
+          work of another genre: medieval compilations and glosses (the Mordechai
+          and the Teshuvot Maimoniyot are, in effect, major collections of
+          medieval Ashkenazi responsa, and Geonic answers survive in Or Zarua,
+          Shibbolei HaLeket and other Rishonim); responsa sections bound into
+          volumes of chiddushim or codes; single-issue pamphlets (kuntresim)
+          that gather many rabbis' answers on one controversy; and the
+          footnotes of modern codes that record a living decisor's rulings.
+        weight: >-
+          The author's own authority, with more risk in transmission than an
+          author-edited collection: abridgement, editorial additions and the
+          compiler's selection. The Rema relied heavily on the Mordechai. A
+          footnote reporting what a decisor said is a student's report (see A4).
+        examples:
+          - Teshuvot Maimoniyot, appended to Hagahot Maimoniyot and printed with the Mishneh Torah from 1509
+          - the Mordechai (long and short recensions)
+          - Or HaYashar (Amsterdam 1769, on the Get of Cleves) and Eleh Divrei HaBrit (Altona 1819, against the Hamburg Temple)
+          - the footnotes of Shemirat Shabbat KeHilchata, recording rulings of R. Shlomo Zalman Auerbach
+        access:
+          - inside the host works, in Sefaria, Bar-Ilan and the scanned libraries
+          - Glick's bibliography (E4) deliberately lists responsa printed in books of other genres
+        cautions:
+          - Cite the host work's own reference and its recension or edition (e.g. "Mordechai, Yevamot §n"); index these with a host-work field, since a search of a library's responsa shelf misses them.
+          - Pamphlets were partisan by design; name the controversy and the other side's pamphlet.
+          - Later editions of Shemirat Shabbat KeHilchata moved some lenient rulings from the text to the footnotes; a footnote leniency is not the book's bottom line.
+      - id: A4
+        name: Rulings recorded by others
+        he: 'פסקים שבעל פה ורשימות תלמידים'
+        what: >-
+          Books compiled by students, grandsons, gabbaim or attendants that
+          record a decisor's oral answers, his personal conduct (hanhagot), or
+          short replies gathered from many questioners. Since the 1990s much of
+          what circulates as "the ruling of" a great posek comes from such books.
+          They differ from a responsum in four ways: the posek usually did not
+          write or review the text, the question and its circumstances are often
+          missing, a single remark or observed act is turned into a rule, and the
+          editors select and sometimes reshape the material.
+        weight: >-
+          Below the decisor's own writings. Within the category, a collection
+          published by the family or an official institute with review ranks
+          above one compiled by a single student, which ranks above anonymous
+          reports. The tradition itself warns about this: in 1798 the Vilna beit
+          din banned printing anything in the Vilna Gaon's name unless it was
+          verified, and R. Moshe Feinstein's sons wrote that rulings recorded
+          without their reasoning "cannot be considered a ruling for the
+          generations".
+        examples:
+          - Ma'aseh Rav (customs of the Vilna Gaon, 1832)
+          - Halichot Shlomo (R. Shlomo Zalman Auerbach, edited by his grandsons)
+          - Orchot Rabbeinu (the Steipler, 5 vols)
+          - Ashrei HaIsh (R. Yosef Shalom Elyashiv, ed. R. Yechezkel Feinhandler)
+          - Masoret Moshe (R. Moshe Feinstein, from his grandson's notes)
+          - Nefesh HaRav (R. Joseph B. Soloveitchik, by R. Hershel Schachter)
+          - Da'at Noteh and Derekh Sicha (the one-line answers of R. Chaim Kanievsky)
+        access:
+          - mostly print and Otzar HaChochma
+          - Ma'aseh Rav on Sefaria
+        cautions:
+          - Cite the compiler as well as the decisor ("Ashrei HaIsh, ed. Feinhandler, citing R. Elyashiv"), never the decisor alone.
+          - Where the decisor also wrote responsa, check the report against them and flag contradictions instead of harmonizing them.
+          - A report of a great rabbi's own conduct is not a ruling for others.
+          - One-line answers hide the reasoning; show the question as printed.
+          - Some posthumous books were disputed for tendentious editing (e.g. the suppressed second and third volumes of Minchat Shlomo, 1999).
+      - id: A5
+        name: Special genres
+        he: 'סוגות מיוחדות'
+        what: >-
+          Writings in responsa form that differ in how the answer was obtained,
+          what it is about, or why it was written. Each needs its own label in
+          the skill.
+        children:
+          - id: A5.1
+            name: Answers from heaven
+            he: 'שו"ת מן השמים'
+            what: >-
+              She'elot u-Teshuvot min HaShamayim, in which R. Yaakov HaLevi of
+              Marvège (early 13th century) put questions in dreams and recorded
+              the answers.
+            weight: >-
+              Quoted by later authorities (the Radbaz often), but not binding:
+              "it is not in heaven" applies. R. Ovadia Yosef held that such
+              answers may be used but have no priority over ordinary rulings,
+              and that a sage may disagree on his own reasoning.
+            access:
+              - Sefaria (70 simanim)
+              - critical edition by R. Reuven Margaliot (1926; Mossad HaRav Kook 1957)
+          - id: A5.2
+            name: Kabbalistic responsa
+            he: 'שו"ת בתורת הסוד'
+            what: >-
+              Answers on questions of Kabbalah, or answers that rule by
+              kabbalistic considerations.
+            weight: >-
+              Authoritative mainly in Sephardi and kabbalist practice, the school
+              of the Ben Ish Chai and the Kaf HaChaim; R. Ovadia Yosef's school
+              gives Kabbalah less weight against the Shulchan Arukh.
+            examples:
+              - Torah Lishmah (622 responsa signed "Yechezkel Kachli", widely held to be by the Ben Ish Chai; includes kabbalistic answers headed Sod Yesharim)
+            cautions:
+              - Torah Lishmah's authorship and use are disputed; R. Yitzchak Yosef wrote that one should not rule from it.
+          - id: A5.3
+            name: Responsa on belief and Aggadah
+            he: 'שו"ת באמונה ובאגדה'
+            what: >-
+              Answers to theological questions: in letters (A2), in formal
+              collections, and in the "faith" sections of Q&A sites. Many text
+              messages to rabbis today concern worldview rather than law.
+            weight: >-
+              Hashkafa, not halakha; label them so, and keep them apart from
+              rulings on practice.
+            examples:
+              - the Rambam's letters (Iggeret Teiman, Ma'amar Techiyat HaMetim)
+              - the belief sections of letters collections such as Iggerot HaRe'iyah
+          - id: A5.4
+            name: Responsa of catastrophe and crisis
+            he: 'שו"ת מן המצר'
+            what: >-
+              Responsa written in the Holocaust or after it, and mass rulings to
+              free the wives of men missing after wars and disasters (agunot).
+            weight: >-
+              Often deliberately lenient, decided in an emergency (she'at
+              ha-dechak) or to free agunot, and bound to their facts. Never
+              extend such a leniency to an ordinary case.
+            examples:
+              - Mi-Ma'amakim (R. Ephraim Oshry, first written on scraps of cement sacks in the Kovno ghetto and reconstructed after the war)
+              - Mi-Gei HaHaregah (R. Shimon Efrati)
+              - the Yom Kippur War agunah court of R. Ovadia Yosef and the IDF Chief Rabbi (close to 1,000 files; his responsum is in Yabia Omer)
+              - the 9/11 agunot, released by the Beth Din of America with R. Zalman Nechemia Goldberg
+              - rulings after 7 October 2023 by the Great Rabbinical Court and a special panel (no collected volume yet)
+            cautions:
+              - Cite the beit din, the date and the evidence it relied on.
+          - id: A5.5
+            name: Constructed questions
+            he: 'שאלות שלא נשאלו'
+            what: >-
+              Analysis written as questions and answers, where the author
+              composed or reshaped the question himself. Printing made
+              "responsa never asked" a literary form.
+            weight: >-
+              Read as analysis rather than precedent: details in the wording of
+              the question may be the author's, not a real case.
+            examples:
+              - Terumat HaDeshen (354 responsa, R. Yisrael Isserlein, d. 1460)
+              - Sha'agat Aryeh (halakhic investigations set out as questions and answers, 1755/56)
+          - id: A5.6
+            name: Forgeries and misattributions
+            he: 'זיופים וייחוס מוטעה'
+            what: >-
+              Responsa falsely presented as the work of an earlier authority, and
+              collections that turn out to mix in other authors.
+            examples:
+              - Besamim Rosh (1793), presented by Saul Berlin as responsa of the Rosh
+              - the Prague edition of Maharam of Rothenburg's responsa, which contains material by others
+            cautions:
+              - Cite medieval responsa as "attributed to X in collection Y (edition Z)" and prefer critical editions when attribution matters.
+          - id: A5.7
+            name: Purim parodies
+            he: 'שו"ת של פורים'
+            what: >-
+              Mock responsa in Purim publications and on Q&A sites, using the form
+              for humour.
+            weight: Not halakha; filter them out.
+            examples:
+              - posts on Mi Yodeya tagged purim-torah-in-jest, with titles starting "PTIJ"
+  - id: B
+    name: Rulings by courts, rabbinates and other bodies
+    he: 'פסיקה של בתי דין, רבנויות וגופים'
+    what: >-
+      Rulings, enactments, decisions, policies and proclamations issued by
+      bodies rather than by one rabbi. Each binds a defined circle: state
+      law (Israel's rabbinical courts, the Chief Rabbinate in its statutory
+      fields, the army rabbinate inside the army), contract (private
+      arbitration), membership (rabbinic associations), communal allegiance
+      (councils of sages; historically, the self-governing community and
+      its councils), or voluntary reliance (kashrut agencies, institutes and
+      batei hora'ah). The skill should cite the body, the date and that
+      scope, and never present an institutional policy as simply "the
+      halakha".
+    children:
+      - id: B1
+        name: Rabbinical courts
+        he: 'בתי דין'
+        what: >-
+          Panels of dayanim that decide concrete cases: divorce and personal
+          status, monetary disputes, conversion. Their written rulings apply
+          halakha to proven facts.
+        weight: >-
+          A reasoned panel ruling applied to facts, binding on the parties.
+          As a halakhic source it differs from a responsum: it is more bound
+          to its facts, and more willing to use compromise (peshara) and
+          commercial custom.
+        children:
+          - id: B1.1
+            name: Israeli state rabbinical courts
+            he: 'בתי הדין הרבניים'
+            what: >-
+              Twelve regional courts and the Great Rabbinical Court of appeal
+              in Jerusalem, presided over by one of the two Chief Rabbis. They
+              have exclusive jurisdiction over the marriage and divorce of
+              Jews in Israel, and handle conversion.
+            weight: >-
+              The only Jewish courts whose rulings have the force of state
+              law, for Jews in Israel. A ruling of the Great Rabbinical Court
+              outranks a regional one.
+            examples:
+              - Piskei Din Rabbaniyim (PD"R, the official printed series, 1954 to the early 2000s; 22 or 23 volumes, as sources differ)
+              - the gov.il rulings database (selected current rulings, parties' names removed)
+              - Shurat HaDin (17 volumes of essays and rulings by serving dayanim)
+              - the yearly Kenes HaDayanim volumes
+              - HaDin VeHaDayan (summaries of family rulings, since 2003)
+            access:
+              - gov.il (free; the PD"R volumes and current rulings)
+              - the "Piskei Din Rabbaniyim" section of Bar-Ilan
+              - Giluy Naot (free aggregator of Israeli case law; allows reuse, including commercial; offers an MCP connector)
+            cautions:
+              - Israeli copyright law gives no copyright in state judicial decisions, so these rulings are the most freely reusable halakhic case law; the dayanim's essays and editors' summaries are not covered.
+              - Published rulings are a small, non-random selection, mostly on marriage, divorce, property and procedure, and they apply Israeli statute beside halakha.
+              - The gov.il database also files some dayanim's essays as rulings; filter or label them.
+              - Cite the PD"R volume and page (e.g. PD"R 12, 103), or the court, file number and date, and keep majority and dissent apart.
+          - id: B1.2
+            name: Private and communal batei din
+            he: 'בתי דין פרטיים וקהילתיים'
+            what: >-
+              Batei din whose authority comes from the parties' signed
+              arbitration agreement, enforced by civil arbitration law, and
+              communally from the duty to litigate before a beit din. Most
+              awards stay confidential; some courts publish anonymized
+              reasoned rulings, and Haredi courts issue public proclamations.
+            weight: >-
+              Binding on the parties only. Each court belongs to a community,
+              and that shapes its defaults, such as the status of state law.
+            examples:
+              - Piskei Din Yerushalayim (the Jerusalem monetary court; 16 volumes since 1991)
+              - Eretz Hemdah-Gazit (seven branches and an appeals court; numbered rulings online, some summarized in English)
+              - Beth Din of America (25 reported decisions and a journal)
+              - Beit Din Tzedek Bnei Brak (founded 1967/68 by R. Nissim Karelitz; few published rulings, many public psakim)
+              - the Badatz of the Eda HaChareidis (Jerusalem; few reasoned rulings, many public psakim and certifications; see B6)
+              - business-halacha centres in the US (Bais HaVaad; the Business Halacha Institute's weekly case studies)
+            access:
+              - psakim.org (about 2,560 rulings from about 95 batei din; free; non-commercial reuse with credit)
+              - the courts' own sites (beitdin.org.il, bethdin.org, beithdin.com)
+            cautions:
+              - Private awards are not covered by the copyright exemption for state courts; the Beth Din of America and the Jerusalem court reserve their rights.
+              - The London Beth Din and the European Beth Din keep their awards confidential.
+      - id: B2
+        name: Chief Rabbinates and local rabbinates
+        he: 'רבנויות ראשיות ומקומיות'
+        what: >-
+          National and city rabbinates that set public halakhic policy,
+          register marriages and supervise kashrut.
+        children:
+          - id: B2.1
+            name: The Chief Rabbinate of Israel
+            he: 'הרבנות הראשית לישראל'
+            what: >-
+              The Chief Rabbinate Council (16 members, presided over by one of
+              the two Chief Rabbis) issues takkanot and decisions on public
+              halakhic policy. By law (1980) it must also answer the public's
+              halakhic questions, though no public answering service of the
+              Council was found.
+            weight: >-
+              State-recognized collective rulings, binding on state religious
+              services: marriage registration, the courts, kashrut. Acceptance
+              varies by community: Haredi bodies reject its authority on
+              brain death, heter mechira and conversion. Much of its output is
+              administrative policy rather than reasoned halakha.
+            examples:
+              - the takkanot of 1944 and 1950 (minimum age of marriage, compulsory chalitza, a ban on a second wife)
+              - the 1986 decision accepting brain-stem death for heart transplants
+              - criteria for recognizing diaspora batei din in conversion (2018)
+              - heter mechira each shmita
+            access:
+              - no official archive of Council decisions; texts surface in the press, in Assia, in Heikhal Yitzchak and in the Heichal Shlomo yearbook Shana BeShana (from 1960)
+            cautions:
+              - Give each decision's date and the camp that dissents from it, and flag doubt about whether it still applies.
+          - id: B2.2
+            name: City and local rabbis
+            he: 'רבני ערים וקהילות'
+            what: >-
+              The rabbi of a city or community (mara de-atra): local kashrut,
+              eruvin, customs and enactments.
+            weight: >-
+              The local rabbi's rulings govern practice in his community and
+              override general codes there; his output is scattered and mostly
+              unpublished.
+          - id: B2.3
+            name: Chief rabbinates outside Israel
+            he: 'רבנויות ראשיות בתפוצות'
+            what: >-
+              National rabbinates in the diaspora, which issue guidance,
+              kashrut lists and beit din services rather than published
+              rulings.
+            examples:
+              - UK Office of the Chief Rabbi (guidance documents; rulings come from the London Beth Din)
+              - France's Consistoire and the Rabbinat de France
+              - South Africa's Chief Rabbi and the Johannesburg Beth Din (articles, dispute policy)
+      - id: B3
+        name: Military rabbinates
+        he: 'רבנות צבאית'
+        what: >-
+          The IDF Military Rabbinate, founded by R. Shlomo Goren in 1948,
+          whose rulings govern kitchens, Shabbat operations and burial in the
+          army.
+        weight: >-
+          Binding inside the army as orders and operational policy;
+          halakhically an institutional ruling shaped by military needs,
+          which Haredi decisors may not accept.
+        examples:
+          - Meishiv Milchama (R. Shlomo Goren's responsa on army, war and security)
+          - Kovetz Piskei Halachot Tzava (1959)
+          - the halakha branch's booklets and the book Torat HaMachane
+          - personal responsa of military rabbis (KeChitzim BeYad Gibor; Kishrei Milchama)
+        cautions:
+          - The branch's journal Machanecha states that its articles are not necessarily the Rabbinate's official position.
+        see_also:
+          - D3 for the US chaplaincy responsa of the Second World War
+      - id: B4
+        name: Councils and rabbinic organizations
+        he: 'מועצות וארגוני רבנים'
+        what: >-
+          Collective statements by councils of sages and by associations of
+          rabbis. None of them is a court ruling.
+        children:
+          - id: B4.1
+            name: Councils of Torah sages
+            he: 'מועצות גדולי התורה'
+            what: >-
+              The councils of the Haredi parties: Moetzet Gedolei HaTorah of
+              Agudat Yisrael (since 1912) and of Degel HaTorah (since
+              1988/89), and Shas's Moetzet Chachmei HaTorah (since 1983).
+            weight: >-
+              Followers treat their directives as binding "da'at Torah", but
+              they are short, unreasoned and mostly political or communal.
+            cautions:
+              - No official archive exists; cite the date and the outlet that reported the directive.
+          - id: B4.2
+            name: Public proclamations
+            he: 'קול קורא ופשקווילים'
+            what: >-
+              The kol korei (a signed open letter) and the pashkevil (a wall
+              poster), the main channel of public rulings in Haredi
+              neighbourhoods: on modesty, voting, protests, technology.
+            weight: >-
+              The weight of the signatories, when the signatures are genuine;
+              posters are often undated and anonymous, and their authenticity
+              and context are often disputed.
+            access:
+              - the National Library of Israel's pashkevil collection (about 15,000 scans online; some blocked outside the library)
+          - id: B4.3
+            name: Rabbinic associations
+            he: 'איגודי רבנים'
+            what: >-
+              Membership bodies that adopt dated resolutions and position
+              papers, often reasoned and posted on their own sites.
+            weight: >-
+              Binding on members' professional conduct at most. Beit Hillel
+              itself says that "a group of rabbis expressing an opinion is not
+              the same as a single rabbi offering a halakhic psak".
+            examples:
+              - Rabbinical Council of America (resolutions, e.g. requiring a halakhic prenuptial agreement, 2016)
+              - Agudath Harabonim (edicts as press notices, e.g. 1997)
+              - Rabbinical Alliance of America (the journal Halachic Discussions)
+              - Conference of European Rabbis (standards set by its Standing Committee)
+              - Tzohar (decisions of its rabbinic council) and Beit Hillel (rulings from a study hall that includes women scholars)
+              - Ichud HaRabbanim LeMa'an Eretz Yisrael (rulings on territorial withdrawal)
+      - id: B5
+        name: Specialized halakhic institutes
+        he: 'מכונים הלכתיים'
+        what: >-
+          Institutes that apply named decisors' rulings to a field: device
+          approvals, supervision protocols, guides, journals, and often a
+          question line or beit hora'ah.
+        weight: >-
+          The rulings of the institute's decisors in institutional form,
+          binding only through voluntary reliance. Policies assume the
+          supervised setting (an approved model, a supervised laboratory) and
+          change over time, so the date belongs in the citation.
+        children:
+          - id: B5.1
+            name: Technology and Shabbat
+            he: 'טכנולוגיה ושבת'
+            examples:
+              - Zomet (device approvals; novel questions go to R. Yaakov Ariel; publishes Techumin)
+              - Institute for Science and Halacha (founded 1965; responsa Ma'aseh Choshev, 10 vols; searchable Q&A)
+          - id: B5.2
+            name: Medicine, fertility and family purity
+            he: 'רפואה, פוריות וטהרת המשפחה'
+            examples:
+              - Schlesinger Institute at Shaare Zedek (Assia; Encyclopedia Hilkhatit Refu'it)
+              - PUAH (beit hora'ah for fertility and niddah; supervision in IVF laboratories; Shu"t PUAH)
+              - Nishmat Yoatzot Halacha (200 certified women advisers; answers reviewed by a supervising rabbi)
+              - Halachic Organ Donor Society (now part of Ematai; lists rabbis on each side of the brain-death debate; not a ruling body)
+          - id: B5.3
+            name: Agriculture and the Land of Israel
+            he: 'חקלאות ומצוות התלויות בארץ'
+            examples:
+              - Machon HaTorah VeHaAretz (shmita, tithes; follows the Chief Rabbinate; publishes Emunat Itecha)
+      - id: B6
+        name: Kashrut agencies
+        he: 'גופי כשרות'
+        what: >-
+          Certifying agencies, whose standards, guides and product lists
+          record their decisors' rulings as policy.
+        weight: >-
+          Policy that binds only those who choose the hechsher, except in
+          Israel, where only the Chief Rabbinate and those it authorizes may
+          certify food as "kosher". Standards differ between agencies, and
+          lists expire.
+        examples:
+          - OU (Daf HaKashrus, monthly since 1992; rulings of R. Yisroel Belsky and R. Hershel Schachter)
+          - Star-K (Kashrus Kurrents, since 1978; policy based on the rulings of R. Moshe Heinemann)
+          - cRc, OK and KLBD (policy pages, magazines and food guides)
+          - the Chief Rabbinate's kashrut division (procedures on gov.il)
+          - the Eda HaChareidis (annual Madrich HaKashrut since 1949) and other badatz certifiers
+        cautions:
+          - Give the date and advise checking the current list.
+      - id: B7
+        name: Batei hora'ah and halakhic hotlines
+        he: 'בתי הוראה וקווי הלכה'
+        what: >-
+          Decision centres where a moreh tzedek (מו"ץ), ordained "yoreh yoreh",
+          answers everyday questions of issur ve-heter (kashrut, niddah,
+          Shabbat), usually orally, by phone or by message, following the
+          rulings of the posek the institution serves. Many were founded to give
+          one posek's rulings, are attached to a beit din for monetary cases,
+          and run 24-hour lines. The answers are private and mostly unpublished:
+          this is a place to ask, not a body of texts.
+        weight: >-
+          A personal ruling for one asker, carrying the weight of the posek
+          whose rulings the beit hora'ah follows. Only printed items can be
+          cited: weekly leaflets, kovatzim, selected answers on websites, and
+          books of a posek's rulings collected by his students.
+        examples:
+          - batei hora'ah that give one posek's rulings (R. Shmuel Wosner, R. Nissim Karelitz and R. Mordechai Gross in Bnei Brak; Ahavat Shalom of R. Yaakov Hillel and Heichal Hora'ah of R. Moshe Brandsdorfer in Jerusalem)
+          - the batei hora'ah of the Eda HaChareidis, listed by town in its kashrut guide; Beit Avraham at Merkaz HaRav; the Moked Halacha of Beit Din Rabbanei Chabad
+          - Kav HaHalacha HaSefaradi (over 300 morei hora'ah ruling by R. Ovadia Yosef; phone, WhatsApp, SMS and walk-in centres; selected answers online) and Halichot Beit Maran (by R. Yitzchak Yosef)
+          - Machon Hora'ah BeYisrael (Jerusalem; anonymous; rules by the asker's own custom, Lithuanian or Chassidic; 763 answers online)
+          - medical lines (Moked HaRav, 24 hours, in Hebrew, Yiddish and English; Hameshivim's Yom Kippur line with Hadassah doctors)
+          - printed output, such as Azamra LeShimcha (weekly leaflet of R. Amram Fried's rulings, later collected by students as Psakim VeHora'ot, 5783), and the kovatzim Sha'arei Hora'ah (R. Shmuel Eliezer Stern's beit hora'ah) and Darkei Hora'ah (R. Asher Weiss's beit din Darchei Torah)
+        access:
+          - the services' own sites (selected answers); leaflets and kovatzim in print
+        cautions:
+          - Cite only printed items, naming the beit hora'ah and the posek it follows, e.g. Azamra LeShimcha no. N (beit hora'ah of R. Amram Fried), date.
+          - Each centre follows a named posek or the asker's own custom. For a practical question the skill can refer the user to a beit hora'ah of their own community, but should not hard-code phone numbers, which change.
+          - None was found that publishes a full archive of its answers; what appears online is a selection.
+        see_also:
+          - C5 for answers by text message and phone from individual rabbis
+          - B5 for institutes with their own batei hora'ah (PUAH, Machon HaTorah VeHaAretz)
+      - id: B8
+        name: Historical councils and communal enactments
+        he: 'סינודים, ועדים ותקנות קהילות'
+        what: >-
+          Before modern states, Jewish communities legislated collectively.
+          Synods, regional councils and single communities issued takkanot
+          (enactments) and bans (herem), ruled in disputes and approved books.
+          This is communal legislation, distinct from responsa and from codes.
+          Most of it survives only in fragments, and much is known only because
+          responsa and codes quote, interpret and apply it.
+        weight: >-
+          A primary historical source for the community that enacted it, not a
+          current ruling: a takkanah binds its own community, and its later
+          force depends on acceptance. The exceptions are takkanot that living
+          custom or a later code adopted. Rabbeinu Gershom's bans and the SHUM
+          dowry-return rule remain part of Ashkenazi practice, and the Fez
+          takkanot governed Moroccan communities into the 20th century.
+        examples:
+          - the takkanot of Rabbeinu Gershom (on polygamy and on divorcing a wife against her will) and the French and Rhineland synods (Troyes, c. 1160, under Rabbeinu Tam and the Rashbam; the SHUM synods of Speyer, Worms and Mainz, 1196–1381, whose dowry-return rule Ashkenazi ketubot still invoke as כתקנת שו"ם)
+          - the Council of Four Lands (Va'ad Arba Aratzot, Poland, c. 1580–1764), whose acts were signed by such authorities as the Maharsha, the Sma, Maharam Lublin, the Shelah and the Taz
+          - the Lithuanian Council (Va'ad Medinat Lita, 1623–1761)
+          - the 311 takkanot of Moravia (1650–1748), drafted largely by R. Menachem Mendel Krochmal, author of the responsa Tzemach Tzedek
+          - Sephardi enactments, such as Valladolid (1432, in Spanish in Hebrew letters) and the Takkanot HaMegorashim of Fez (1494–1929), which Moroccan responsa apply
+        access:
+          - Louis Finkelstein, Jewish Self-Government in the Middle Ages (1924; texts with English translation; public domain in the US; free on the Internet Archive and HathiTrust)
+          - Israel Halperin, Pinkas Va'ad Arba Aratzot (Bialik Institute, 1945; 2nd ed. by Israel Bartal, 1990; in print)
+          - Simon Dubnow, Pinkas HaMedina (Berlin 1925), for Lithuania; Halperin, Takkanot Medinat Mehrin (1952), for Moravia
+          - Kerem Chemer, vol. 2 (Livorno 1871), and the edition of R. Moshe Amar and R. Eliyahu Atzur (5745), for the Fez takkanot
+        cautions:
+          - Present a takkanah as history unless custom or a code adopted it; responsa decide its scope (who is bound, whether it applies in a new place or era, how a herem is lifted).
+          - Cite the body, place, date and edition, e.g. Pinkas Va'ad Arba Aratzot, ed. Halperin–Bartal (1990), no. N. Where a takkanah is known only through a responsum, cite both, e.g. Takkanot SHUM, as cited in Shu"t Maharam (Prague) 1022.
+          - Only three leaves of the Council of Four Lands' own pinkasim survive; the edition is reconstructed from other sources of the period.
+          - The pinkasim of single communities (e.g. Kraków; Altona-Hamburg-Wandsbek) also record takkanot and court acts but were not surveyed for this map.
+        see_also:
+          - B2.1 for the Chief Rabbinate's takkanot of 1944 and 1950
+          - A1.2.1, A1.3.2 and A1.3.4 for the respondents who sat on these councils or applied their takkanot
+  - id: C
+    name: Channels that carry answers
+    he: 'ערוצי פרסום והפצה'
+    what: >-
+      The shared carriers through which answers by individuals and bodies
+      reach readers, from manuscripts to chatbots. The channel does not
+      change who the respondent is, but it changes the form: the newer the
+      channel, the shorter the answer, the fewer the facts, and the more
+      likely that it was never published at all. Ordered roughly by age.
+    children:
+      - id: C1
+        name: Manuscripts and the Cairo Genizah
+        he: 'כתבי יד וגניזת קהיר'
+        what: >-
+          Responsa that survive in manuscript or in Genizah fragments, many
+          still unpublished. New ones keep appearing, in critical editions,
+          in Torah-publisher editions that add "newly found" responsa, and
+          in the manuscript sections of journals. Several medieval
+          collections turn out to include responsa by other authors.
+        weight: >-
+          The author's authority once the attribution is secure; prefer a
+          critical edition when it matters. Fragments may be incomplete, or
+          joined from several pieces.
+        examples:
+          - Simcha Emanuel, Teshuvot Maharam MiRothenburg VeChaveirav (2012; 501 newly published responsa from 13 manuscripts)
+          - Emanuel, Teshuvot HaGeonim HaChadashot (1995)
+          - Machon Yerushalayim editions adding newly found responsa (Maharik 1984, Rambam 2016, Ri Migash 2017)
+          - Ziknei Yehuda (Mossad HaRav Kook 1956, from a single manuscript)
+        access:
+          - NLI Ktiv (about 95% of known Hebrew manuscripts, mostly from microfilm)
+          - Cambridge Digital Library, Taylor-Schechter Genizah collection (193,000 fragments; IIIF)
+          - Friedberg Genizah Project (739,868 images from 60 libraries; registration; moving into Ktiv)
+          - Princeton Geniza Project (documentary texts, including "legal query or responsa"; metadata under CC BY-NC 4.0)
+        cautions:
+          - Cite as "first published from MS [shelfmark], in [edition, year]".
+          - All the Genizah platforms forbid commercial use or building databases from their content; link and quote briefly.
+      - id: C2
+        name: Torah journals
+        he: 'קבצים תורניים וכתבי עת'
+        what: >-
+          Rabbinic periodicals, since 1715, where rabbis put questions to
+          colleagues and print responsa, debates and unpublished manuscripts.
+          Many responsa appeared first in a journal and only later, if ever,
+          in the author's own collection. Most journals mix responsa with
+          essays and chiddushim.
+        weight: >-
+          A responsum by a recognized decisor carries the same weight as in
+          his own collection; check whether he revised it later and cite both
+          versions. A journal essay is analysis, not a ruling; label each
+          item as one or the other.
+        access:
+          - RAMBISH (free index of Torah journals)
+          - RAMBI (NLI index of academic articles)
+          - Kotar (about 10,000 scanned articles, inside the Bar-Ilan Responsa Project)
+          - Asif (full text of about 60 Religious-Zionist journals; personal use only)
+          - many runs in Otzar HaChochma and HebrewBooks
+        cautions:
+          - Cite author, journal, volume or issue, year and siman or page.
+        children:
+          - id: C2.1
+            name: Early and European journals
+            he: 'כתבי עת מוקדמים באירופה'
+            span: 1715–1944
+            examples:
+              - Ferrara 1715 (students' responsa under R. Yitzchak Lampronti)
+              - Pri Etz Chaim (Amsterdam, from 1728)
+              - Shomer Tziyon HaNe'eman (Altona 1846–1857)
+              - Tel Talpiot (Vác 1892–1944, where rabbis of small Hungarian communities put questions to its readers)
+              - Vayelaket Yosef (Munkács 1899–1918)
+              - Beit Va'ad LaChachamim (Satmar 1922–1940)
+          - id: C2.2
+            name: Haredi journals
+            he: 'קבצים תורניים חרדיים'
+            span: from 1913
+            examples:
+              - HaPardes (from 1913; Chicago from 1927)
+              - HaMaor (Brooklyn, from 1950; over 450 issues; first venue of many rulings, including R. Moshe Feinstein's)
+              - Moriah (Machon Yerushalayim)
+              - Yeshurun
+              - Kovetz Beit Aharon VeYisrael
+          - id: C2.3
+            name: Religious-Zionist and professional journals in Israel
+            he: 'כתבי עת ציוניים-דתיים ומקצועיים בישראל'
+            examples:
+              - Techumin (Zomet, from 1980; 46 volumes; halakha and technology, state and society)
+              - Assia (Schlesinger Institute, from 1970; medical halakha)
+              - Emunat Itecha
+              - Ma'aliyot
+              - HaMa'ayan
+          - id: C2.4
+            name: English-language journals
+            he: 'כתבי עת באנגלית'
+            examples:
+              - Tradition (RCA, from 1958; R. J. David Bleich's survey of recent halakhic literature; open archive)
+              - Journal of Halacha and Contemporary Society
+              - Hakirah (free PDFs)
+            cautions:
+              - Mostly essays that analyze responsa, not responsa.
+      - id: C3
+        name: Newsletters, newspapers and radio
+        he: 'עלונים, עיתונות ורדיו'
+        what: >-
+          Columns and broadcasts in which a rabbi answers readers' or
+          listeners' questions. Some were later expanded into printed
+          responsa.
+        weight: >-
+          The respondent's own authority, but brief and short on facts. Where
+          a printed version exists, cite the book, which is the authoritative
+          form.
+        examples:
+          - R. Ovadia Yosef's "Pinat HaHalacha" on Israeli radio (from about 1970), expanded into Yechaveh Da'at (first volume 5737, 1976–77)
+          - R. Yosef Simcha Ginsburg's column in Chabad's weekly Sichat HaShavua (since 1986; collected in 2 volumes, over 800 answers)
+          - the "Shu"t SMS" column in Olam Katan (since 2004; R. Shlomo Aviner and R. Shmuel Eliyahu)
+          - Revivim (R. Eliezer Melamed, in Besheva)
+          - Headlines (Dovid Lichtenstein, a layman; radio interviews with decisors, later books)
+      - id: C4
+        name: Ask-the-Rabbi websites
+        he: 'אתרי "שאל את הרב"'
+        what: >-
+          Websites where a roster of rabbis answers questions from the
+          public, browsable by topic. The largest are Israeli and Hebrew;
+          the main English ones are Chabad and Haredi outreach sites.
+        weight: >-
+          Answers are short and usually by one rabbi, of uneven depth; attribute each to the answering rabbi and the site, and
+          keep the site's community lens.
+        cautions:
+          - Most sites grant no open licence and some forbid scraping; link and quote briefly.
+        children:
+          - id: C4.1
+            name: Hebrew, in Israel
+            he: 'אתרים בעברית בישראל'
+            examples:
+              - Yeshiva.org.il (Yeshivat Beit El; over 100,000 answers)
+              - Din (Jerusalem Institute for Dayanut; tens of thousands of answers)
+              - Kipa
+              - Shu"t Breslov (online since 2012; 13 printed volumes)
+              - Machon Shilo (R. David Bar-Hayim; minority method, flag it)
+          - id: C4.2
+            name: English and diaspora
+            he: 'אתרים באנגלית ובתפוצות'
+            examples:
+              - Chabad.org (over 500,000 questions in 2001–06)
+              - Ohr Somayach (its answers are now AI-generated, see C7)
+              - Aish.com
+              - JewishAnswers.org (Project Genesis / Torah.org)
+              - Dinonline
+              - Eretz Hemdah
+          - id: C4.3
+            name: Sephardi daily-halakha sites
+            he: 'אתרי "הלכה יומית" ספרדיים'
+            examples:
+              - Halacha Yomit (founded 2005 under R. Ovadia Yosef; Hebrew, English, Spanish, French)
+              - DailyHalacha (R. Eli Mansour, Brooklyn)
+          - id: C4.4
+            name: Specialized sites
+            he: 'אתרים ייעודיים'
+            examples:
+              - Nishmat Yoatzot Halacha (women halakhic advisers on family purity and women's health)
+              - the Q&A pages of kashrut agencies (Star-K, OU; see B6)
+              - Halachipedia (a community wiki digest with footnotes)
+      - id: C5
+        name: Text messages, WhatsApp and phone lines
+        he: 'מסרונים, ווטסאפ וקווים טלפוניים'
+        what: >-
+          Brief answers by text message, WhatsApp or telephone, often with
+          the asker anonymous. Leading Religious-Zionist rabbis receive about
+          1,500 questions a week, many about worldview rather than law. Most
+          answers are never published.
+        weight: >-
+          Below a written responsum by the same rabbi: a brief answer with the
+          facts unknown. Unpublished answers cannot be cited; the skill can
+          refer users to these services for personal questions.
+        examples:
+          - R. Shlomo Aviner's text-message responsa (about 200 a day; Short & Sweet, 2012; Piskei Shlomo, 3 vols, 2013)
+          - Tzohar's anonymous WhatsApp service "Yesh Lecha Rav" (2026)
+        see_also:
+          - B7 for the batei hora'ah behind most phone and WhatsApp lines (Kav HaHalacha HaSefaradi, Machon Hora'ah BeYisrael)
+      - id: C6
+        name: Community Q&A forums
+        he: 'פורומים וקהילות שאלות ותשובות'
+        what: >-
+          Sites where users, not an institution's rabbis, ask and answer
+          questions, and scholars' forums where rabbis and students debate.
+        weight: >-
+          Not rulings; pointers only, useful for finding sources and seeing
+          how questions are framed.
+        examples:
+          - Mi Yodeya (Judaism Stack Exchange; CC BY-SA 2.5, 3.0 or 4.0 by date of post)
+          - the Otzar HaTorah forum (Hebrew)
+        cautions:
+          - Filter out Purim parodies (tag purim-torah-in-jest, titles starting "PTIJ").
+          - Mi Yodeya content may be reused with attribution and share-alike.
+      - id: C7
+        name: AI answer services
+        he: 'מענה בבינה מלאכותית'
+        what: >-
+          Chatbots that answer halakhic questions from a library or from an
+          archive of past answers.
+        weight: >-
+          Not psak, by near-consensus of rabbinic voices from 2023 to 2026; at
+          most a study aid whose every citation must be checked in the books.
+        examples:
+          - Ohr Somayach's AI Ask the Rabbi (states that it "can get things wrong" and is "not a personal ruling")
+          - Sefaria's Library Assistant (launched 2026; gives no rulings)
+          - Aish's Rabbi AI (2025)
+          - Rav Dicta (Dicta, beta 2025)
+        cautions:
+          - Never cite as a source. Ohr Somayach's disclaimers are a ready model for the skill's own.
+  - id: D
+    name: Responsa outside Orthodox halakha
+    he: 'תשובות מחוץ להלכה האורתודוקסית'
+    what: >-
+      Committees of the non-Orthodox movements also write responsa. They use
+      a different method, treating halakha as historically evolving,
+      adopting positions by committee vote or offering non-binding guidance.
+      The skill must label these and never blend them into an Orthodox
+      answer, and tag every source with its stream. Karaite rulings fall
+      outside rabbinic halakha altogether and are out of scope.
+    children:
+      - id: D1
+        name: Conservative and Masorti
+        he: 'התנועה הקונסרבטיבית והמסורתית'
+        what: >-
+          The Committee on Jewish Law and Standards of the Rabbinical Assembly
+          (CJLS, founded 1927 as the Committee on Jewish Law) in North America,
+          and the Va'ad Halakhah of the Rabbinical Assembly of Israel (since
+          1985).
+        weight: >-
+          Guidance for Conservative and Masorti rabbis and communities; a
+          committee may validate more than one position.
+        examples:
+          - CJLS teshuvot (e.g. on electricity on Shabbat)
+          - Responsa of the Va'ad Halakhah (6 volumes, 1985–1998, Hebrew, with English summaries)
+          - The Responsa of Professor Louis Ginzberg (ed. David Golinkin, 1996)
+        access:
+          - rabbinicalassembly.org
+          - responsafortoday.com (David Golinkin)
+      - id: D2
+        name: Reform and Progressive
+        he: 'התנועה הרפורמית והפרוגרסיבית'
+        what: >-
+          The Responsa Committee of the Central Conference of American Rabbis
+          (CCAR, established 1906 or 1907; first responsum printed 1913), plus
+          the collections of Solomon Freehof and Walter Jacob.
+        weight: >-
+          Explicitly non-binding advice.
+        examples:
+          - American Reform Responsa 1889–1983 (ed. Walter Jacob)
+          - Reform Responsa volumes (CCAR Press)
+          - Freehof's Recent Reform Responsa (1963) and Current Reform Responsa (1969)
+        access:
+          - searchable database of responsa from 1980 onward at responsa.ccarpress.org
+          - CCAR Press e-books
+        cautions:
+          - Responsa are numbered by Hebrew year (e.g. 5758.9).
+      - id: D3
+        name: Interdenominational
+        he: 'תשובות בין-זרמיות'
+        what: >-
+          Answers written jointly by Orthodox, Conservative and Reform rabbis,
+          chiefly for Jewish military chaplains.
+        examples:
+          - Collected Responsa in Wartime (US chaplaincy committee, Second World War)
+          - Collected Responsa to Chaplains (1953)
+        access:
+          - both on Sefaria's "Modern" responsa shelf
+        cautions:
+          - Easy to misclassify as Orthodox because they sit beside Orthodox responsa on Sefaria.
+  - id: E
+    name: Finding aids and databases
+    he: 'כלי עזר ומאגרים'
+    what: >-
+      The secondary layer: works and tools that digest, index, list,
+      translate or host the sources in Parts A to D. They are how a
+      responsum on a given question is found, but they are not authorities
+      in themselves. The skill should cite the responsum and say which aid
+      led to it.
+    children:
+      - id: E1
+        name: Digests keyed to the codes
+        he: 'ליקוטי פסקים על סדר השולחן ערוך'
+        what: >-
+          Works that gather the rulings of responsa law by law, along the Tur,
+          the Shulchan Arukh or the Mishnah Berurah, often printed in the
+          margins of the code. They are the standard way into the responsa on
+          any law.
+        weight: >-
+          Maps, not rulings. The classic digests are broadly neutral; the
+          modern ones have a school behind them.
+        examples:
+          - Knesset HaGedolah (R. Chaim Benveniste, 17th century; the Chida wrote that no one should rule without consulting it)
+          - Birkei Yosef (the Chida)
+          - Ba'er Heitev (18th century, on all four sections)
+          - Sha'arei Teshuvah on Orach Chaim (1820)
+          - Pitchei Teshuvah on Yoreh De'ah, Even HaEzer and Choshen Mishpat (1836–1871; its author read 180 responsa books for Yoreh De'ah alone)
+          - Darkhei Teshuvah on Yoreh De'ah (from 1892)
+          - Otzar HaPoskim on Even HaEzer (from 1947)
+          - Piskei Teshuvot on Orach Chaim (R. Simcha Rabinowitz; in Mishnah Berurah order, leaning to Chassidic custom)
+          - Yalkut Yosef (began as a digest of R. Ovadia Yosef's rulings; the later volumes are his son R. Yitzchak Yosef's own)
+      - id: E2
+        name: Encyclopedias
+        he: 'אנציקלופדיות הלכתיות'
+        what: >-
+          Alphabetical or topical works that summarize responsa across all of
+          halakha or one field.
+        examples:
+          - Pachad Yitzchak (R. Yitzchak Lampronti, 18th century)
+          - Sdei Chemed (R. Chaim Chizkiyahu Medini, 1891–1912)
+          - Encyclopedia Talmudit (from 1947; 54 volumes so far)
+          - Encyclopedia Hilkhatit Refu'it (R. Avraham Steinberg; medical halakha; 7 volumes in the 2006 edition, English translation 2003)
+          - Nishmat Avraham (Prof. Abraham S. Abraham; medical halakha)
+      - id: E3
+        name: Indexes
+        he: 'מפתחות'
+        what: >-
+          Indexes that point into responsa by topic, by Talmud page, by
+          source, or into a single collection or journal.
+        examples:
+          - Otzar HaGeonim (B. M. Lewin, from 1928; Geonic responsa by Talmud page)
+          - the responsa indexes of the Hebrew University's Institute for Research in Jewish Law (from 1963)
+          - Yad Moshe (a topic index to Igrot Moshe, 1987)
+          - indexes to journals, such as Tel Talpiot's own index, RAMBISH and RAMBI (see C2)
+      - id: E4
+        name: Bibliographies and catalogues
+        he: 'ביבליוגרפיות וקטלוגים'
+        what: >-
+          Lists of the books themselves: which responsa collections exist, in
+          which editions and with which approbations. Useful for exact
+          citation and for detecting forgeries and misattributions.
+        examples:
+          - Boaz Cohen, Kuntres HaTeshuvot (1930)
+          - Shmuel Glick, Kuntress HaTeshuvot HeChadash (4 vols, 2006–2010; covers print to 2000, including responsa inside other books)
+          - the Bibliography of the Hebrew Book 1470–1960 (NLI; free online; over 115,000 records)
+          - Ben-Jacob, Otzar HaSefarim (1880); Friedberg, Beit Eked Sefarim (2nd ed. 1951–56); Vinograd, Otzar HaSefer HaIvri (1993–95)
+          - the Chida's Shem HaGedolim (1774–86; about 2,200 rabbis and their books)
+        access:
+          - the NLI catalogue for books after 1960
+      - id: E5
+        name: Translations and anthologies
+        he: 'תרגומים ולקטים'
+        what: >-
+          Responsa translated into English or other languages, whole or in
+          selections, and surveys that summarize them.
+        examples:
+          - Solomon Freehof, A Treasury of Responsa (1963)
+          - Avraham Yaakov Finkel, The Responsa Anthology (1990)
+          - Irving Agus, Rabbi Meir of Rothenburg (1947; public domain, on Sefaria)
+          - Ephraim Oshry, Responsa from the Holocaust (1983)
+          - Moshe Tendler, Responsa of Rav Moshe Feinstein, Care of the Critically Ill (1996; CC BY on Sefaria)
+          - R. J. David Bleich, Contemporary Halakhic Problems (6 vols, 1977–2012; analysis rather than rulings)
+          - Sefaria's community translations (CC0) and its Responsa Anthology
+        cautions:
+          - Most Hebrew collections have no full translation, and selections abridge; cite the original and the translation separately.
+      - id: E6
+        name: Scholarship on the genre
+        he: 'מחקר'
+        what: >-
+          Academic studies of the history, form and authority of responsa.
+        examples:
+          - Menachem Elon, Jewish Law, ch. 39, "The Responsa Literature"
+          - Solomon Freehof, The Responsa Literature (1955)
+          - Peter Haas, Responsa, Literary History of a Rabbinic Genre (1996)
+          - Haym Soloveitchik, The Use of Responsa as an Historical Source (1990, Hebrew)
+          - Shmuel Glick, Eshnav le-Sifrut HaTeshuvot (2012)
+      - id: E7
+        name: Digital libraries and databases
+        he: 'מאגרים דיגיטליים'
+        what: >-
+          Where the texts are read and searched today. They differ sharply in
+          coverage, text quality and reuse rights, which decides what the
+          skill may index.
+        children:
+          - id: E7.1
+            name: Typed-text databases, commercial
+            he: 'מאגרי טקסט מסחריים'
+            examples:
+              - Bar-Ilan Responsa Project, version 34 (2026; over 100,000 responsa with cross-links, plus rabbinical-court rulings and the Kotar journal articles; login required; no API)
+            cautions:
+              - Proprietary; using it in an AI product needs a licence.
+          - id: E7.2
+            name: Typed-text libraries, open
+            he: 'ספריות טקסט פתוחות'
+            examples:
+              - Sefaria (API and MCP server; licence set per edition; 102 responsa titles)
+              - Dicta Library (415 responsa books, CC BY-SA 4.0; OCR text that may contain errors)
+              - Hebrew Wikisource (CC BY-SA 4.0)
+          - id: E7.3
+            name: Scanned libraries
+            he: 'ספריות סרוקות'
+            examples:
+              - Otzar HaChochma (over 150,000 books and journal issues; subscription)
+              - HebrewBooks (free scans; personal use only, no bots)
+              - National Library of Israel (catalogue API and IIIF images)
+              - Otzrot HaShut of Otzar HaPoskim (about 500,000 entries linked to about 4,000 scanned responsa books)
+          - id: E7.4
+            name: Q&A archives
+            he: 'ארכיוני שאלות ותשובות'
+            examples:
+              - the archives of the sites in C4 (Yeshiva.org.il alone holds over 100,000 answers)
+              - Mi Yodeya (CC BY-SA), the one large open archive (see C6)
+            cautions:
+              - The rabbinic sites carry no open licence and some forbid scraping; link and quote briefly rather than ingest.
