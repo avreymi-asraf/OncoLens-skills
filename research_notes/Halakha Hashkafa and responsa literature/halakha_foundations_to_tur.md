@@ -418,7 +418,7 @@ Nearly every core Hebrew/Aramaic text in scope is on Sefaria as structured, addr
 - **Bar-Ilan Responsa Project** (commercial):
   - Began in 1963; online since January 2007; won the Israel Prize in 2007.
   - "over 1,000" seforim as of version 32+ (2024).
-  - Bases its texts on "the most accurate printed editions", is reputed to be relatively error-free, and has about 360,000 internal hyperlinks plus a Hebrew-specific search engine.
+  - Tries to base its texts on "the most accurate printed editions" (though copyright sometimes prevents this), is reputed to be relatively error-free, and has about 360,000 internal hyperlinks plus a Hebrew-specific search engine.
   - Its additions lists include the Vilna Tosefta with commentaries, the Ein Yaakov, "Kovetz Shitot Kamai" (about 60 volumes of Rishonim) and Halakhot Pesukot.
   - — [WP: "Torah database" (served at the HebrewBooks.org redirect)](https://en.wikipedia.org/wiki/HebrewBooks.org); [Bar-Ilan Responsa homepage](https://www.responsa.co.il/home.en-US.aspx)
 - **Al-HaTorah** "Mikraot Gedolot" offers the Tanakh with a very large selectable commentator set, including Midreshei Halakhah, "Mitzvot Links" (מוני המצוות), Torat HaGeonim, R. Chananel, Ramban and the Tur's Torah commentaries. — [Al-HaTorah Mikraot Gedolot](https://mg.alhatorah.org/)
